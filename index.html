@@ -24,8 +24,8 @@ a { color: #0a5c73; }
 a:hover { text-decoration: underline !important; }
 a:focus-visible { outline: 3px solid #ff9a4d; outline-offset: 3px; }
 </style>
-<link rel="stylesheet" href="assets/css/play.css">
-<noscript><style>#build,#cards{display:none}</style></noscript>
+<link rel="stylesheet" href="assets/css/play.css?v=5">
+<noscript><style>#build,#parts,#cards,.dare{display:none}</style></noscript>
 </head>
 <body>
 <div style="font-family: 'Atkinson Hyperlegible Next', system-ui, sans-serif; font-size: 18px; line-height: 1.55; color: #08302e; background: #ffffff; overflow-x: clip">
@@ -116,6 +116,12 @@ Akamai Youth</a>
 <div class="acts"><button class="big power" id="power" disabled>Turn it on</button><button class="big" id="again">Start over</button></div>
 </div>
 </div>
+</div></section>
+
+<section id="parts"><div class="in">
+<h2>Know your parts</h2>
+<p class="lead">Tap a picture to find out what it does. Then take the quiz.</p>
+<div class="know"><div id="tiles"></div><div id="pane"></div></div>
 </div></section>
 
 <section id="families" style="background: #e6f6ec">
@@ -248,6 +254,6 @@ Akamai Youth</a>
 </footer>
 
 </div>
-<script src="assets/js/play.js"></script>
+<script src="assets/js/play.js?v=5"></script>
 </body>
 </html>
