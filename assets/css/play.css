@@ -106,3 +106,15 @@
 .ctl button{width:44px;height:44px;padding:11px;border:0;border-radius:50%;background:none;color:var(--ink);cursor:pointer}.ctl button:hover{background:var(--mint)}
 .ctl svg{display:block;width:22px;height:22px}.ctl .all{margin-left:auto;color:var(--sea);font-weight:700;padding:10px 0}
 @media(prefers-reduced-motion:reduce){.slide{transition:none}}
+.events{position:relative;display:flex;align-items:center;background:var(--sun);color:var(--ink);font-size:18px;line-height:1.3}
+.events[hidden]{display:none}
+.events>strong{flex:none;align-self:stretch;display:flex;align-items:center;padding:0 22px 0 max(24px,calc(50vw - 596px));background:var(--ink);color:#fff;font:600 18px/1.2 Lexend,system-ui,sans-serif}
+.view{flex:1;min-width:0;overflow:hidden}.run{display:flex;width:max-content;animation:slide linear infinite}
+.events ul{display:flex;flex:none;margin:0;padding:0;list-style:none}.events li{flex:none}
+.events li a,.events li span{display:block;padding:18px 0 18px 48px;color:var(--ink);text-decoration:none;white-space:nowrap}.events li a:hover,.events li a:focus-visible{text-decoration:underline!important}
+.events b{margin-right:6px}.view:hover .run,.view:focus-within .run,.paused .run{animation-play-state:paused}
+.events button{flex:none;width:48px;height:48px;margin:0 10px;padding:12px;border:0;border-radius:50%;background:none;color:var(--ink);cursor:pointer}.events button[hidden]{display:none}.events button svg{display:block;width:24px;height:24px}
+.events button:focus-visible,.events a:focus-visible{outline:3px solid var(--ink);outline-offset:-4px}
+.events.still .run{width:auto;animation:none}.events.still ul{flex:1 1 auto;min-width:0;flex-wrap:wrap}.events.still li{flex:0 1 auto;min-width:0}.events.still li a,.events.still li span{white-space:normal;padding:12px 24px}
+@keyframes slide{to{transform:translateX(var(--w))}}
+@media(max-width:600px){.events>strong{padding:0 14px 0 24px;font-size:16px}.events button{margin:0 4px}}
