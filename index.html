@@ -24,6 +24,8 @@ a { color: #0a5c73; }
 a:hover { text-decoration: underline !important; }
 a:focus-visible { outline: 3px solid #ff9a4d; outline-offset: 3px; }
 </style>
+<link rel="stylesheet" href="assets/css/play.css">
+<noscript><style>#build,#cards{display:none}</style></noscript>
 </head>
 <body>
 <div style="font-family: 'Atkinson Hyperlegible Next', system-ui, sans-serif; font-size: 18px; line-height: 1.55; color: #08302e; background: #ffffff; overflow-x: clip">
@@ -36,6 +38,7 @@ Akamai Youth</a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 24px; font-weight: 600; font-size: 17px">
 <a href="#workshop" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Workshop</a>
 <a href="#program" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Program</a>
+<a href="#build" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Play</a>
 <a href="#volunteer" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Volunteer</a>
 <a href="#support" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Partners</a>
 <a href="#about" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">About</a>
@@ -94,6 +97,26 @@ Akamai Youth</a>
 </div>
 </section>
 
+<section id="build"><div class="in">
+<h2>How fast can you build a computer?</h2>
+<p class="lead">Drag each part to where it belongs. You can also tap a part, then tap its spot.</p>
+<div class="game">
+<div><div class="case" id="case">
+<svg viewBox="0 0 1000 800" aria-hidden="true"><rect x="40" y="40" width="920" height="720" rx="14" fill="#0e5a49"/>
+<g class="trace"><path d="M500 220H600"/><path d="M390 340V430L350 470V520"/><path d="M660 460V520L720 580"/><path d="M280 220H160L110 270V560L150 600H230"/><path d="M300 330L220 410V480"/></g>
+<g fill="#a9dfe2"><circle cx="110" cy="420" r="9"/><circle cx="220" cy="484" r="9"/><circle cx="160" cy="220" r="9"/></g></svg>
+<div id="slots"></div>
+</div>
+<div class="hello" id="hello" hidden>Aloha! Your computer works.</div></div>
+<div class="side">
+<div class="tray" id="tray"></div>
+<div class="say" id="say" aria-live="polite"><b>Ready to build?</b>Pick a part to start. Hint: the CPU is a good one to do first.</div>
+<div class="clock" id="clock"></div>
+<div class="acts"><button class="big power" id="power" disabled>Turn it on</button><button class="big" id="again">Start over</button></div>
+</div>
+</div>
+</div></section>
+
 <section id="families" style="background: #e6f6ec">
 <div style="max-width: 1240px; margin: 0 auto; padding: clamp(48px, 6vw, 88px) 24px; display: flex; flex-wrap: wrap; gap: 40px 80px">
 <div style="flex: 1 1 340px; min-width: 0">
@@ -136,6 +159,12 @@ Akamai Youth</a>
 </div>
 </div>
 </section>
+
+<section id="cards"><div class="in">
+<div class="top"><div><h2>Question of the day</h2><p>Tap your best guess. <strong id="score" aria-live="polite"></strong></p></div>
+<div class="nav"><button id="prev" aria-label="Previous cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" aria-label="Next cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+<div class="row" id="row"></div>
+</div></section>
 
 <section style="background: #e6f6ec">
 <div style="max-width: 1240px; margin: 0 auto; padding: clamp(48px, 6vw, 88px) 24px">
@@ -218,5 +247,6 @@ Akamai Youth</a>
 </footer>
 
 </div>
+<script src="assets/js/play.js"></script>
 </body>
 </html>
