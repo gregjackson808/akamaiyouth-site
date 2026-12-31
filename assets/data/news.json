@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "date": "2026-12-30",
+    "title": "Hawaiʻi Student Uses AI to Study Coral Reefs",
+    "text": [
+      "Nathan Fitzpatrick, a PhD student at the University of Hawaiʻi at Mānoa, is building AI models to study Hawaiian coral reefs. The project uses machine learning, a kind of AI that finds patterns in data.",
+      "The goal is to forecast how reefs may respond to warmer water and fishing. The models are designed to spot early warning signs, so people can choose ways to help reefs stay strong."
+    ],
+    "question": "If AI could help you study one place in nature, what would you want to learn about it?",
+    "sourceName": "University of Hawaiʻi News",
+    "sourceUrl": "https://www.hawaii.edu/news/2026/12/18/fitzpatrick-noaa-fellowship/"
+  }
+]
