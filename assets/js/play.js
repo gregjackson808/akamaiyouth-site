@@ -43,6 +43,47 @@ $('power').onclick=()=>{on=true;clearInterval(tick);const v=+secs(),o=best(v);$(
  say(o&&v<o?'New best time: '+v+' seconds!':'Built in '+v+' seconds!',(o&&v>=o?'Your best is '+o+' seconds. ':'Can you go faster? ')+'At our workshop, students get to open up a real one.');draw();party()};
 $('again').onclick=()=>{start();say('Go again!','The parts are mixed up. Beat your time!')};
 start();
+// Know your parts: definitions and quiz. Edit the words here.
+const K={
+cpu:{n:'CPU',l:'Central processing unit',d:'The computer’s main worker. It follows billions of instructions every second.',a:'Like a super-fast cook following a recipe.',v:P.cpu.v},
+ram:{n:'RAM',l:'Random access memory',d:'Short-term memory. It holds what you’re using right now and forgets it when the power goes off.',a:'Like your desk while you do homework.',v:P.ram.v},
+mb:{n:'Motherboard',l:'The main board',d:'The big board that the other parts connect to. It lets them talk to each other.',a:'Like the roads that connect a town.',v:'<svg viewBox="0 0 100 100"><rect x="6" y="6" width="88" height="88" rx="7" fill="#3b9c83"/><rect x="20" y="20" width="30" height="30" rx="3" fill="#dfeff0"/><rect x="27" y="27" width="16" height="16" fill="#0a5c73"/><path d="M62 18V56M71 18V56M80 18V56" stroke="#08302e" stroke-width="5"/><path d="M35 50V64L24 74M43 50V60L56 72" stroke="#ff9a4d" stroke-width="4" fill="none"/><rect x="54" y="68" width="30" height="8" fill="#08302e"/><rect x="54" y="80" width="30" height="8" fill="#08302e"/></svg>'},
+fan:{n:'Fan',l:'Cooling fan',d:'Blows heat away so the parts don’t get too hot.',a:'Like a fan in your room on a hot day.',v:P.fan.v},
+psu:{n:'Power supply',l:'Also called a PSU',d:'Takes electricity from the wall and turns it into the kind the parts can use. Never open one!',a:'Like food for your body.',v:P.psu.v},
+hdd:{n:'Hard drive',l:'Storage type, also called an HDD',d:'Saves files on spinning discs. It holds a lot, but it’s slower and doesn’t like being dropped.',a:'Like a record player for your files.',v:'<svg viewBox="0 0 100 100"><rect x="12" y="4" width="76" height="92" rx="7" fill="#dfeff0"/><circle cx="50" cy="42" r="31" fill="#8fb3b5"/><circle cx="50" cy="42" r="31" fill="none" stroke="#08302e" stroke-width="3"/><circle cx="50" cy="42" r="20" fill="none" stroke="#fff" stroke-width="2"/><circle cx="50" cy="42" r="8" fill="#08302e"/><path d="M76 84 56 52" stroke="#ff9a4d" stroke-width="7" stroke-linecap="round"/><circle cx="76" cy="84" r="8" fill="#ff9a4d"/></svg>'},
+ssd:{n:'SSD',l:'Storage type: solid-state drive',d:'Saves files on chips. Nothing inside moves, so it’s faster and tougher than a hard drive.',a:'Like a backpack that opens instantly.',v:'<svg viewBox="0 0 160 70"><rect x="4" y="8" width="152" height="54" rx="5" fill="#0a5c73"/><g fill="#08302e"><rect x="34" y="18" width="32" height="34" rx="3"/><rect x="74" y="18" width="32" height="34" rx="3"/></g><rect x="114" y="24" width="20" height="22" rx="2" fill="#a9dfe2"/><path d="M10 14V56" stroke="#ff9a4d" stroke-width="9" stroke-dasharray="5 3"/><circle cx="150" cy="35" r="6" fill="#fff"/></svg>'},
+usb:{n:'USB flash drive',l:'Storage type you can carry',d:'A small stick for carrying files. Plug it into a computer’s USB port.',a:'Like a pocket for your files.',v:'<svg viewBox="0 0 160 70"><rect x="4" y="18" width="40" height="34" fill="#c3d6d8"/><rect x="14" y="25" width="10" height="7" fill="#08302e"/><rect x="14" y="38" width="10" height="7" fill="#08302e"/><rect x="42" y="9" width="110" height="52" rx="12" fill="#ff9a4d"/><circle cx="134" cy="35" r="7" fill="#fff"/><path d="M62 35h44" stroke="#08302e" stroke-width="6" stroke-linecap="round"/></svg>'},
+sd:{n:'Memory card',l:'Storage type for cameras and game systems',d:'A tiny card that saves photos, videos and games.',a:'Like a sticker-sized photo album.',v:'<svg viewBox="0 0 100 100"><path d="M18 6H62L84 28V94H18Z" fill="#0a5c73"/><g fill="#ff9a4d"><rect x="26" y="14" width="7" height="18"/><rect x="37" y="14" width="7" height="18"/><rect x="48" y="14" width="7" height="18"/><rect x="59" y="22" width="7" height="12"/></g><rect x="28" y="46" width="46" height="36" rx="4" fill="#fff"/></svg>'}};
+const S=['hdd','ssd','usb','sd'];
+const B=[
+...S.map(k=>({pic:k,q:'Name this storage type.',c:S.map(x=>K[x].n),a:K[k].n,w:K[k].d})),
+{pic:'ram',q:'Do you know what RAM is?',c:['Short-term memory','A place to save photos forever','A kind of battery'],a:'Short-term memory',w:K.ram.d},
+{pic:'cpu',q:'What does the CPU do?',c:['Follows instructions','Cools the computer','Plays the sound'],a:'Follows instructions',w:K.cpu.d},
+{q:'Which part do the other parts connect to?',c:['Motherboard','Fan','Memory card'],a:'Motherboard',w:K.mb.d},
+{q:'Which storage type has spinning discs inside?',c:['Hard drive','SSD','USB flash drive'],a:'Hard drive',w:K.hdd.d},
+{q:'Which is usually faster?',c:['SSD','Hard drive'],a:'SSD',w:K.ssd.d},
+{q:'Which part should you never open?',c:['Power supply','A computer case with a grown-up','A lunch box'],a:'Power supply',w:'It can hold dangerous electricity, even when it’s unplugged.'}];
+const pane=$('pane'),mk=(t,x,k)=>{const e=document.createElement(t);if(x)e.textContent=x;if(k)e.className=k;pane.append(e);return e};
+const pic=k=>{mk('div','','pic').innerHTML=K[k].v};
+$('tiles').innerHTML=Object.entries(K).map(([k,x])=>`<button type="button" class="tile" data-k="${k}">${x.v}${x.n}</button>`).join('');
+const mark=k=>document.querySelectorAll('.tile').forEach(t=>t.setAttribute('aria-pressed',t.dataset.k===k));
+const show=k=>{$('parts').classList.remove('quiz');const x=K[k];mark(k);pane.replaceChildren();pic(k);mk('h3',x.n);mk('p',x.l,'long');mk('p',x.d);mk('p',x.a,'like');mk('button','Quiz me','big').onclick=quiz};
+$('tiles').onclick=e=>{const t=e.target.closest('.tile');if(t)show(t.dataset.k)};
+const quiz=()=>{
+ // Six questions each round, always with at least two "name this storage type" pictures.
+ const st=mix(B.slice(0,4)),set=mix([...st.slice(0,2),...mix([...st.slice(2),...B.slice(4)]).slice(0,4)]);let i=0,pts=0;mark('');
+ $('parts').classList.add('quiz');$('parts').scrollIntoView({block:'start'});
+ const ask=()=>{const q=set[i];pane.replaceChildren();mk('p','Question '+(i+1)+' of '+set.length,'long');if(q.pic)pic(q.pic);
+  const h=mk('h3',q.q);h.tabIndex=-1;if(i)h.focus({preventScroll:true});
+  mix(q.c).forEach(c=>{mk('button',c,'pick').onclick=()=>{const ok=c===q.a;if(ok)pts++;pane.querySelectorAll('.pick').forEach(b=>b.remove());
+   const w=mk('p',ok?pickOne(Y):pickOne(N),'wow');w.tabIndex=-1;if(!ok)mk('p','Answer: '+q.a,'long');mk('p',q.w);
+   mk('button',i+1<set.length?'Next':'See my score','big').onclick=()=>{i++;i<set.length?ask():end()};w.focus({preventScroll:true})}})};
+ const end=()=>{pane.replaceChildren();const h=mk('h3',pts+' out of '+set.length+'!');h.tabIndex=-1;h.focus({preventScroll:true});
+  mk('p',pts===set.length?'Perfect score! You’re a hardware hero.':pts>=set.length/2?'Nice work! You really know your parts.':'Good start! Look at the parts, then try again.');
+  mk('button','Play again','big').onclick=quiz;mk('button','Back to the parts','big').onclick=()=>show('cpu');if(pts===set.length)party()};
+ ask()};
+show('ram');
+
 const Y=['Yes!','Nailed it!','Boom!','You got it!'],N=['Ooh, tricky one!','So close!','Good try!'];
 const pickOne=a=>a[Math.floor(Math.random()*a.length)];
 fetch('assets/data/questions.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(Q=>{
