@@ -9,5 +9,49 @@
     "question": "If AI could help you study one place in nature, what would you want to learn about it?",
     "sourceName": "University of Hawaiʻi News",
     "sourceUrl": "https://www.hawaii.edu/news/2026/12/18/fitzpatrick-noaa-fellowship/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "AI Helps Read Ancient Star Diaries",
+    "text": [
+      "More than 2,000 years ago, people in Babylon wrote down what they saw in the night sky on clay tablets. Now researchers at the University of Chicago are using AI to pull information out of those records.",
+      "AI can make mistakes, so the team checks its answers. They use math to work out where the Moon, planets and stars really were on those nights."
+    ],
+    "question": "If you kept a diary for people 2,000 years from now, what would you write about?",
+    "sourceName": "University of Chicago News",
+    "sourceUrl": "https://news.uchicago.edu/story/looking-stars-researchers-use-ai-decipher-ancient-babylonian-astronomical-diaries"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Students Help Design a Fairer AI Helper",
+    "text": [
+      "Five high school students who are blind or have low vision helped Georgia Tech researchers imagine a better AI helper for learning to code with music.",
+      "They didn’t want AI to do the work for them. They wanted a guide that finds the problem, explains it and lets them fix it. The researchers plan to build and test a helper like that next."
+    ],
+    "question": "When should a helper give you the answer, and when should it just give you a hint?",
+    "sourceName": "Georgia Tech News",
+    "sourceUrl": "https://news.gatech.edu/news/2026/12/03/georgia-tech-researchers-show-how-design-more-accessible-ai"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Robots Get a Better Memory",
+    "text": [
+      "Researchers at MIT and Carnegie Mellon University found a new way to help robots remember what they have seen. Large AI models teach a smaller, faster one which details matter.",
+      "In tests, a robot arm picked up cubes and put them away correctly about 92% of the time. One day, this could help robots do jobs in places like kitchens."
+    ],
+    "question": "What chore would you teach a robot first, and what would it need to remember?",
+    "sourceName": "MIT News",
+    "sourceUrl": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Can AI Understand What Animals Say?",
+    "text": [
+      "Scientists use AI to sort the sounds of whales, bats and birds. But does it know what the sounds mean? A team led by Tel Aviv University tested the idea with sounds from toddlers too young to really talk.",
+      "AI could find patterns, but it often mixed up what the toddlers wanted. The team says people still need to watch how animals act, not just listen."
+    ],
+    "question": "What animal would you most like to understand, and how would you figure out what it means?",
+    "sourceName": "Tel Aviv University",
+    "sourceUrl": "https://english.tau.ac.il/research/decoding-animal-language"
   }
 ]
