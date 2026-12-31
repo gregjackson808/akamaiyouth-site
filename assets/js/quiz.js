@@ -54,14 +54,4 @@ if($('adds')){
   document.querySelectorAll('#adds button').forEach((b,i)=>b.setAttribute('aria-pressed',!!on[i]))};
  A.forEach((a,i)=>{const b=mk($('adds'),'button',a[0]);b.type='button';b.onclick=()=>{on[i]^=1;paint()}});paint();
 }
-if($('stories')){
- // News lives in assets/data/news.json, newest first. The section stays hidden while the list is empty.
- fetch('assets/data/news.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(N=>{
-  if(!N.length)return;
-  N.slice(0,6).forEach(n=>{const a=mk($('stories'),'article');
-   mk(a,'p',new Date(n.date+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}),'topic');
-   mk(a,'h3',n.title);n.text.forEach(p=>mk(a,'p',p));mk(a,'p',n.question,'think');
-   if(/^https:\/\//.test(n.sourceUrl)){const l=mk(mk(a,'p','For grown-ups: ','from'),'a',n.sourceName);l.href=n.sourceUrl}});
-  $('news').hidden=false}).catch(()=>{});
-}
 }
