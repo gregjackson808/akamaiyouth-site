@@ -24,7 +24,7 @@ a { color: #0a5c73; }
 a:hover { text-decoration: underline !important; }
 a:focus-visible { outline: 3px solid #ff9a4d; outline-offset: 3px; }
 </style>
-<link rel="stylesheet" href="assets/css/play.css?v=5">
+<link rel="stylesheet" href="assets/css/play.css?v=6">
 <noscript><style>#build,#parts,#cards,.dare{display:none}</style></noscript>
 </head>
 <body>
@@ -100,18 +100,18 @@ Akamai Youth</a>
 
 <section id="build"><div class="in">
 <h2>How fast can you build a computer?</h2>
-<p class="lead">Drag each part to where it belongs. You can also tap a part, then tap its spot.</p>
+<p class="lead">Read each clue, then drag the part that does that job. You can also tap a part, then tap a spot. Wrong guesses add 3 seconds! <a href="#parts">Learn the parts first</a></p>
 <div class="game">
 <div><div class="case" id="case">
 <svg viewBox="0 0 1000 800" aria-hidden="true"><rect x="40" y="40" width="920" height="720" rx="14" fill="#0e5a49"/>
-<g class="trace"><path d="M500 220H600"/><path d="M390 340V430L350 470V520"/><path d="M660 460V520L720 580"/><path d="M280 220H160L110 270V560L150 600H230"/><path d="M300 330L220 410V480"/></g>
-<g fill="#a9dfe2"><circle cx="110" cy="420" r="9"/><circle cx="220" cy="484" r="9"/><circle cx="160" cy="220" r="9"/></g></svg>
+<g class="trace"><path d="M345 199H365M635 199H655M490 591H510"/><path d="M210 334V380L300 456"/><path d="M500 334V380L420 456M500 380L580 456"/><path d="M790 334V380L700 456"/><path d="M220 591H140L90 541V410M780 591H860L910 541V410"/></g>
+<g fill="#a9dfe2"><circle cx="90" cy="410" r="9"/><circle cx="910" cy="410" r="9"/></g></svg>
 <div id="slots"></div>
 </div>
 <div class="hello" id="hello" hidden>Aloha! Your computer works.</div></div>
 <div class="side">
 <div class="tray" id="tray"></div>
-<div class="say" id="say" aria-live="polite"><b>Ready to build?</b>Pick a part to start. Hint: the CPU is a good one to do first.</div>
+<div class="say" id="say" aria-live="polite"><b>Ready to build?</b>Pick a part to start the clock.</div>
 <div class="clock" id="clock"></div>
 <div class="acts"><button class="big power" id="power" disabled>Turn it on</button><button class="big" id="again">Start over</button></div>
 </div>
@@ -254,6 +254,6 @@ Akamai Youth</a>
 </footer>
 
 </div>
-<script src="assets/js/play.js?v=5"></script>
+<script src="assets/js/play.js?v=6"></script>
 </body>
 </html>
