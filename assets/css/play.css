@@ -58,3 +58,4 @@
 @keyframes fall{to{transform:translateY(110vh) rotate(700deg)}}
 @media (prefers-reduced-motion:reduce){#build *,#cards *{animation:none!important;transition:none!important}}
 @media(max-width:400px){.part{font-size:12px}}
+.part{grid-template-columns:minmax(0,1fr)}.part svg{max-width:100%}@media(min-width:821px) and (max-width:1180px){.part{font-size:13px}}
