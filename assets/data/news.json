@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Can AI Help Decode the Ocean’s “Snow”?",
+    "text": [
+      "Tiny bits of material are always drifting down from near the ocean’s surface to the deep sea. Scientists call this “marine snow,” and it carries nutrients like carbon.",
+      "Researchers at the University of Rhode Island and the University of Maine plan to photograph it with underwater cameras. They hope to use the pictures to train an AI model that helps predict changes in the ocean."
+    ],
+    "question": "If you could leave a camera deep in the ocean for a year, what would you hope to see?",
+    "sourceName": "Portland Press Herald",
+    "sourceUrl": "https://www.pressherald.com/2026/12/01/umaine-and-uri-researchers-hope-ai-will-help-decode-marine-snow/"
+  },
+  {
     "date": "2026-12-30",
     "title": "Hawaiʻi Student Uses AI to Study Coral Reefs",
     "text": [
