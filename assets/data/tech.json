@@ -1,0 +1,111 @@
+[
+  {
+    "topic": "The bug story",
+    "question": "Problems in computer programs are called “bugs.” Who was using that word for machine trouble way back in the 1800s?",
+    "choices": [
+      "Thomas Edison",
+      "Bill Gates",
+      "Grace Hopper"
+    ],
+    "answer": 0,
+    "why": "Edison used “bug” for problems in his inventions, long before there were computers."
+  },
+  {
+    "topic": "The bug story",
+    "question": "In 1947, engineers at Harvard found something stuck inside a giant computer. What was it?",
+    "choices": [
+      "A moth",
+      "A peanut butter sandwich",
+      "A pencil"
+    ],
+    "answer": 0,
+    "why": "A real bug! They taped it into their logbook and joked that it was the “first actual case of bug being found.”"
+  },
+  {
+    "topic": "The bug story",
+    "question": "Which computer pioneer helped make the moth story famous?",
+    "choices": [
+      "Grace Hopper",
+      "Tim Berners-Lee",
+      "Albert Einstein"
+    ],
+    "answer": 0,
+    "why": "She was on the Harvard team and later became a Navy rear admiral. Many people say she found the moth, but it was probably someone else on the team."
+  },
+  {
+    "topic": "The bug story",
+    "question": "So what does it mean to “debug” a program today?",
+    "choices": [
+      "Find and fix its mistakes",
+      "Spray it with bug spray",
+      "Delete the whole thing"
+    ],
+    "answer": 0,
+    "why": "Even expert programmers do it every day. Bugs are a normal part of making things."
+  },
+  {
+    "topic": "How big was it?",
+    "question": "How big was a typical business computer in 1970?",
+    "choices": [
+      "It filled much of a room",
+      "About as big as a backpack",
+      "About as big as a phone"
+    ],
+    "answer": 0,
+    "why": "Big computers were rows of tall cabinets. Most belonged to businesses, universities and governments."
+  },
+  {
+    "topic": "How big was it?",
+    "question": "By 1980, people could buy a computer for home. How big was it?",
+    "choices": [
+      "It fit on a desk",
+      "It filled a garage",
+      "It fit in a pocket"
+    ],
+    "answer": 0,
+    "why": "Home computers sat on a desk. Many used a TV or a small, boxy screen."
+  },
+  {
+    "topic": "How big was it?",
+    "question": "What did a typical computer look like in 1990?",
+    "choices": [
+      "A desktop box with a bulky screen",
+      "A touchscreen tablet",
+      "A smartwatch"
+    ],
+    "answer": 0,
+    "why": "Desktop computers were common, and more of them came with a mouse. Laptops existed, but they were heavy."
+  },
+  {
+    "topic": "Made in Hawaiʻi",
+    "question": "In 1971, a University of Hawaiʻi team sent computer data by radio between islands. What was it called?",
+    "choices": [
+      "ALOHAnet",
+      "SurfNet",
+      "PineappleOS"
+    ],
+    "answer": 0,
+    "why": "ALOHAnet helped lead to the wireless networks we use now. A big piece of tech history started right here."
+  },
+  {
+    "topic": "The internet",
+    "question": "Who invented the World Wide Web?",
+    "choices": [
+      "Tim Berners-Lee",
+      "Thomas Edison",
+      "Grace Hopper"
+    ],
+    "answer": 0,
+    "why": "He proposed it in 1989 while working at CERN, a science lab in Switzerland. By 1990 he had built the first web browser."
+  },
+  {
+    "topic": "Then and now",
+    "question": "Which has more computing power?",
+    "choices": [
+      "A phone today",
+      "A room-sized computer from 1970"
+    ],
+    "answer": 0,
+    "why": "It’s not even close! Computer parts got so tiny that billions of them now fit in your hand."
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "topic": "AI history",
+    "question": "When did scientists first use the name “artificial intelligence”?",
+    "choices": [
+      "The 1950s",
+      "The 1990s",
+      "2022"
+    ],
+    "answer": 0,
+    "why": "Scientists used it in a 1955 plan for a summer project. AI is older than most of your teachers!"
+  },
+  {
+    "topic": "AI history",
+    "question": "ELIZA was one of the first chatbots. When was it made?",
+    "choices": [
+      "The 1960s",
+      "The 2000s",
+      "Last year"
+    ],
+    "answer": 0,
+    "why": "It was made in 1966. ELIZA mostly turned what you typed into a question, but some people felt like it understood them."
+  },
+  {
+    "topic": "AI history",
+    "question": "In 1997, a computer named Deep Blue beat the world champion. At what game?",
+    "choices": [
+      "Chess",
+      "Checkers",
+      "Rock paper scissors"
+    ],
+    "answer": 0,
+    "why": "It beat Garry Kasparov, the world chess champion."
+  },
+  {
+    "topic": "How AI works",
+    "question": "An AI sees “Twinkle, twinkle, little…” What does it do next?",
+    "choices": [
+      "Guesses the most likely next word",
+      "Looks out the window",
+      "Remembers its childhood"
+    ],
+    "answer": 0,
+    "why": "Chatbots write by guessing what comes next, a little at a time. They learned the patterns from huge amounts of text."
+  },
+  {
+    "topic": "How AI works",
+    "question": "Sometimes AI makes things up and sounds sure about it. What is that called?",
+    "choices": [
+      "A hallucination",
+      "A daydream",
+      "A sneeze"
+    ],
+    "answer": 0,
+    "why": "That’s why you should check important answers somewhere else."
+  },
+  {
+    "topic": "Ask it better",
+    "question": "You want help with a science project. Which question gets the most useful answer?",
+    "choices": [
+      "Volcanoes?",
+      "Explain how Hawaiʻi’s volcanoes formed, in five sentences for a 7th grader"
+    ],
+    "answer": 1,
+    "why": "Say what you want, who it’s for and how long it should be."
+  },
+  {
+    "topic": "Ask it better",
+    "question": "The AI’s answer is too hard to understand. What’s a good next step?",
+    "choices": [
+      "Ask it to explain more simply",
+      "Give up",
+      "Type the same thing in ALL CAPS"
+    ],
+    "answer": 0,
+    "why": "You can keep asking. Try “Use easier words” or “Give me an example.”"
+  },
+  {
+    "topic": "Stay safe",
+    "question": "Which of these should you never type into a chatbot?",
+    "choices": [
+      "Your home address",
+      "A question about sharks",
+      "A math word you don’t know"
+    ],
+    "answer": 0,
+    "why": "Keep private things private: your address, phone number, school, passwords and photos."
+  },
+  {
+    "topic": "Think for yourself",
+    "question": "AI tells you a surprising fact for your report. What should you do?",
+    "choices": [
+      "Check it with another source",
+      "Copy it right away",
+      "Send it to everyone"
+    ],
+    "answer": 0,
+    "why": "Look for a trusted website or book, or ask a teacher or librarian."
+  },
+  {
+    "topic": "Think for yourself",
+    "question": "What’s a fair way to use AI for homework, if your teacher allows it?",
+    "choices": [
+      "Ask it to explain, then do the work yourself",
+      "Have it write the whole thing"
+    ],
+    "answer": 0,
+    "why": "AI can be a helper, but your brain only gets stronger if you use it. Ask your teacher what’s okay."
+  }
+]

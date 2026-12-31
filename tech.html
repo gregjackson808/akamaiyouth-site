@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How well do you know technology? | Akamai Youth</title>
+<meta name="description" content="A fun tech history quiz for kids: where the word bug came from, how big computers used to be, and a Hawaiʻi first.">
+<meta name="author" content="Greg Jackson">
+<link rel="canonical" href="https://www.akamaiyouth.org/tech.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.akamaiyouth.org/tech.html">
+<meta property="og:title" content="How well do you know technology?">
+<meta property="og:description" content="A fun tech history quiz for kids: where the word bug came from, how big computers used to be, and a Hawaiʻi first.">
+<meta property="og:image" content="https://www.akamaiyouth.org/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -4 44 44'%3E%3Cpath d='M1 35 14 12l7 9L30 3l13 32Z' fill='%230e5a49'/%3E%3Cpath d='M30 5v9l-5 5v7l-6 6' fill='none' stroke='%23ff9a4d' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&amp;family=Lexend:wght@500;600;700&amp;display=swap">
+<style>
+body { margin: 0; }
+a { color: #0a5c73; }
+a:hover { text-decoration: underline !important; }
+a:focus-visible { outline: 3px solid #ff9a4d; outline-offset: 3px; }
+</style>
+<link rel="stylesheet" href="assets/css/quiz.css?v=7">
+</head>
+<body class="tech">
+<header style="background: #a9dfe2">
+<div style="max-width: 1240px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<a href="./#top" style="display: flex; align-items: center; gap: 12px; min-height: 44px; color: #08302e; text-decoration: none; font-family: Lexend, system-ui, sans-serif; font-weight: 700; font-size: 22px">
+<svg width="44" height="36" viewBox="0 0 44 36" aria-hidden="true"><path d="M1 35 14 12l7 9L30 3l13 32Z" fill="#0e5a49"></path><path d="M30 5v9l-5 5v7l-6 6" fill="none" stroke="#ff9a4d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="19" cy="32" r="3" fill="#ff9a4d"></circle></svg>
+Akamai Youth</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 24px; font-weight: 600; font-size: 17px">
+<a href="./#workshop" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Workshop</a>
+<a href="./#program" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Program</a>
+<a href="./#build" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Play</a>
+<a href="./#volunteer" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Volunteer</a>
+<a href="./#support" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Partners</a>
+<a href="./#about" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">About</a>
+<a href="./#contact" style="display: flex; align-items: center; min-height: 44px; color: #08302e; text-decoration: none">Contact</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="top"><div class="in two">
+<div><h1>How well do you know technology?</h1><p class="lead">Ten questions. Real bugs, giant computers and something amazing that started in Hawaiʻi. Need a clue? Try the time machine below.</p></div>
+<div id="quiz" class="pane" data-src="assets/data/tech.json"><noscript>This quiz needs JavaScript turned on.</noscript></div>
+</div></section>
+<section class="time"><div class="in"><h2>Computer time machine</h2><p class="lead">Pick a year to see how big a typical computer was next to a person.</p>
+<div class="years" id="years"></div><div class="scene" id="scene"></div><p class="cap" id="cap" aria-live="polite"></p></div></section>
+<section class="src"><div class="in"><h2>Where we checked our facts</h2><ul>
+<li><a href="https://www.si.edu/object/log-book-computer-bug:nmah_334663">Smithsonian: the logbook with the moth</a></li>
+<li><a href="https://www.computerhistory.org/tdih/september/9/">Computer History Museum: the word “bug”</a></li>
+<li><a href="https://www.hawaii.edu/news/2020/10/13/alohanet-honored-as-engineering-milestone/">University of Hawaiʻi: ALOHAnet</a></li>
+<li><a href="https://www.computerhistory.org/timeline/1990/">Computer History Museum: the first web browser</a></li></ul></div></section>
+<section class="more"><div class="in"><h2>Keep playing</h2><div class="doors"><a class="door d2" href="ai.html"><strong>How well do you know AI?</strong><span>Learn how it works and how to ask it better questions</span></a><a class="door d3" href="./#build"><strong>How fast can you build a computer?</strong><span>Race the clock</span></a></div></div></section>
+</main>
+<footer><div class="in"><span>© Akamai Youth, a Hawaiʻi-based 501(c)(3) nonprofit</span><span><a href="./">Home</a> <a href="mailto:info@akamaiyouth.org">info@akamaiyouth.org</a></span></div></footer>
+<script src="assets/js/quiz.js?v=7"></script>
+</body>
+</html>
