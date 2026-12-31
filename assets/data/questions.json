@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Hardware",
+    "question": "Why does a computer have a fan?",
+    "choices": [
+      "To cool it down",
+      "To make a breeze",
+      "To play music"
+    ],
+    "answer": 0,
+    "why": "Computer parts get hot when they work hard. The fan pushes the heat away."
+  },
+  {
+    "topic": "Artificial intelligence",
+    "question": "Does AI always tell the truth?",
+    "choices": [
+      "Yes, always",
+      "No, it can be wrong"
+    ],
+    "answer": 1,
+    "why": "AI can sound very sure and still be wrong. Check important things with a grown-up you trust."
+  },
+  {
+    "topic": "Staying safe",
+    "question": "Which password is hardest to guess?",
+    "choices": [
+      "12345",
+      "Your pet’s name",
+      "Four random words"
+    ],
+    "answer": 2,
+    "why": "Long and random wins. Share it only with your parent or guardian."
+  },
+  {
+    "topic": "How it works",
+    "question": "Why do computers use 0s and 1s?",
+    "choices": [
+      "They ran out of numbers",
+      "Tiny switches: off and on"
+    ],
+    "answer": 1,
+    "why": "Inside are billions of tiny switches. A 0 means off and a 1 means on."
+  },
+  {
+    "topic": "Artificial intelligence",
+    "question": "How does AI learn?",
+    "choices": [
+      "From tons of examples",
+      "By going to school"
+    ],
+    "answer": 0,
+    "why": "It looks for patterns in a huge number of examples. It doesn’t think or feel the way you do."
+  },
+  {
+    "topic": "Hardware",
+    "question": "Which one forgets when the power goes off?",
+    "choices": [
+      "RAM",
+      "Storage"
+    ],
+    "answer": 0,
+    "why": "RAM is like your desk, for what you’re doing now. Storage is like your backpack, for keeping things."
+  },
+  {
+    "topic": "Staying safe",
+    "question": "Someone online asks where you live. What do you do?",
+    "choices": [
+      "Tell them",
+      "Stop and tell a grown-up"
+    ],
+    "answer": 1,
+    "why": "Don’t answer. Stop chatting and tell a grown-up you trust right away."
+  }
+]
