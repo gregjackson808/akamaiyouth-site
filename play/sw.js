@@ -1,5 +1,5 @@
 // Keeps the game playable without internet. Newest version first; saved copy when offline.
-const CACHE='toaster-2';
+const CACHE='toaster-3';
 const FILES=['./','privacy.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','fonts/nunito-latin-wght-normal.woff2','fonts/nunito-latin-ext-wght-normal.woff2','fonts/baloo-2-latin-wght-normal.woff2','fonts/baloo-2-latin-ext-wght-normal.woff2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('toaster-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))});
