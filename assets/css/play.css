@@ -118,3 +118,17 @@
 .events.still .run{width:auto;animation:none}.events.still ul{flex:1 1 auto;min-width:0;flex-wrap:wrap}.events.still li{flex:0 1 auto;min-width:0}.events.still li a,.events.still li span{white-space:normal;padding:12px 24px}
 @keyframes slide{to{transform:translateX(var(--w))}}
 @media(max-width:600px){.events>strong{padding:0 14px 0 24px;font-size:16px}.events button{margin:0 4px}}
+
+#play{background:#ffd53d;color:#2a1633}
+#play .in{display:flex;flex-wrap:wrap;align-items:center;gap:28px 64px}
+#play .in>div{flex:1 1 380px;min-width:0}
+#play h2{margin:0;font:700 clamp(38px,5vw,64px)/1.04 Lexend,system-ui,sans-serif;letter-spacing:-.02em}
+#play .lead{margin:16px 0 0;font-size:22px;max-width:520px}
+#play .sub{margin:14px 0 0}
+#play .go{display:inline-flex;align-items:center;min-height:62px;margin-top:24px;padding:0 38px;border:3px solid #2a1633;border-radius:14px;background:#ffb08a;color:#2a1633;box-shadow:0 5px 0 #2a1633;font:700 24px/1 Lexend,system-ui,sans-serif;text-decoration:none}
+#play .go:active{transform:translateY(4px);box-shadow:0 1px 0 #2a1633}
+#play .go:focus-visible{outline:4px solid #2a1633;outline-offset:4px}
+#play .glitch{flex:0 1 330px;max-width:70vw;margin:0 auto}
+#play .glitch svg{display:block;width:100%;height:auto;transition:transform .2s}
+@media(hover:hover){#play .glitch:hover svg{transform:rotate(-4deg)}}
+@media(prefers-reduced-motion:reduce){#play *{transition:none!important}}

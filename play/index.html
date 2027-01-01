@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Don’t trust the toaster | Akamai Youth</title>
+<meta name="description" content="A free, funny game about using AI wisely and staying safe online. Catch Glitch, the know-it-all toaster. For kids, teens and brave grown-ups. No accounts and no ads.">
+<meta name="author" content="Greg Jackson">
+<meta name="keywords" content="Akamai Youth, AI for kids, online safety, cybersecurity game, Hawaiʻi">
+<link rel="canonical" href="https://www.akamaiyouth.org/play/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.akamaiyouth.org/play/">
+<meta property="og:title" content="Don’t trust the toaster">
+<meta property="og:description" content="A free, funny game about using AI wisely and staying safe online. Catch Glitch, the know-it-all toaster. For kids, teens and brave grown-ups. No accounts and no ads.">
+<meta property="og:image" content="https://www.akamaiyouth.org/play/share.png">
+<meta property="og:image:alt" content="A smiling cartoon toaster on a yellow background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffd53d">
+<link rel="icon" href="icon-192.png" type="image/png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="Toaster">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+@font-face{font-family:'Nunito';font-weight:200 1000;font-display:swap;src:url(fonts/nunito-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Nunito';font-weight:200 1000;font-display:swap;src:url(fonts/nunito-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:'Baloo 2';font-weight:400 800;font-display:swap;src:url(fonts/baloo-2-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Baloo 2';font-weight:400 800;font-display:swap;src:url(fonts/baloo-2-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF}
+
+:root{color-scheme:light;--ink:#2a1633;--bg:#ffd53d;--hot:#ff5436;--card:#fffdf6;--ok:#12805c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 18px/1.45 Nunito,system-ui,sans-serif;overflow-x:clip;transition:background .35s;touch-action:manipulation}
+h1,h2,.big{font-family:"Baloo 2",Nunito,sans-serif;font-weight:800;line-height:1.02;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(44px,13vw,76px)}h2{font-size:clamp(27px,7.4vw,38px)}p{margin:0}
+#app{max-width:620px;margin:auto;min-height:100svh;padding:14px 18px 28px;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.brand{font:600 15px Nunito,sans-serif;color:inherit;background:none;border:0;padding:6px 0;text-align:left;cursor:pointer}.brand{text-decoration:none;min-height:44px;display:flex;align-items:center;flex-wrap:wrap}.head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:4px}#quit{font:800 16px Nunito,sans-serif;color:var(--ink);background:var(--card);border:3px solid var(--ink);border-radius:99px;min-height:44px;padding:0 16px;flex:none;cursor:pointer}.out{display:block;width:fit-content;color:inherit;font-weight:800;padding:10px 0}footer a{color:inherit;font-weight:800;display:inline-block;padding:10px 0}.boo.ask{background:#ffd53d;color:var(--ink)}.boo.ask .alt{margin-top:0}.go.alt{background:var(--card);color:var(--ink);text-shadow:none;font-size:21px}.bars{display:grid;gap:12px;margin:10px 0}.bars div{display:grid;grid-template-columns:1fr auto;gap:3px 10px;font-weight:800}.bars i{grid-column:1/-1;height:24px;border:3px solid var(--ink);border-radius:8px;background:#ffd53d}.bars .top1 i{background:#35c4d7}.panel{background:var(--card);border:3px solid var(--ink);border-radius:22px;padding:18px}
+.alt small{display:block;font:600 15px Nunito,sans-serif}.qa{display:grid;gap:18px}.qa h3{font:800 23px/1.1 'Baloo 2',Nunito,sans-serif;margin:0 0 4px}.qa ul{margin:0;padding-left:22px}.brand b{font:800 19px 'Baloo 2',Nunito,sans-serif;margin-right:4px}footer{font-size:13px;text-align:center;padding-top:22px}
+.dots{display:flex;gap:7px}.dots i{width:26px;height:24px;border:3px solid var(--ink);border-radius:9px 9px 5px 5px;background:#fff6}
+.dots .y{background:#f2a33c}.dots .n{background:#5b4450}.dots .now{background:#fff}
+#snd{font:800 15px Nunito,sans-serif;min-height:44px;padding:0 14px;border:3px solid var(--ink);border-radius:99px;background:none;color:inherit;cursor:pointer}
+#stage{flex:1;display:flex;flex-direction:column;gap:16px;justify-content:center;outline:none}
+.hero{display:flex;align-items:flex-end;gap:10px}
+.say{background:var(--card);border:3px solid var(--ink);border-radius:20px 20px 20px 4px;padding:12px 16px;margin-bottom:34px;flex:1}
+button.opt,.go{display:block;width:100%;text-align:left;font:800 18px/1.3 Nunito,sans-serif;color:var(--ink);background:var(--card);border:3px solid var(--ink);border-radius:18px;padding:15px 18px;min-height:58px;box-shadow:0 5px 0 var(--ink);cursor:pointer}
+button:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)!important}
+button:focus-visible{outline:4px solid #1746d1;outline-offset:3px}
+.opts{display:grid;gap:13px}.opt{animation:up .35s both}.opt:nth-child(2){animation-delay:.25s}.opt:nth-child(3){animation-delay:.5s}
+.go{background:var(--hot);color:#fff;text-align:center;font:800 24px "Baloo 2",Nunito,sans-serif;text-shadow:0 1px 1px #0005}.go:disabled{opacity:.45;cursor:default}
+.opt.bad{opacity:.45;text-decoration:line-through;box-shadow:none}.opt.good{background:#c5f5d8}
+.sign{display:inline-block;background:var(--ink);color:#fff;border-radius:8px;padding:3px 9px 1px;margin-top:7px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:13px}.two button{text-align:center;min-height:84px;font-size:20px}
+.flip{background:var(--card);border:3px solid var(--ink);border-radius:24px;min-height:150px;display:grid;place-items:center;text-align:center;padding:20px;animation:pop .28s}
+.flip.y{background:#c5f5d8}.flip.n{background:#ffc9bd}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips button{width:auto;min-height:48px;padding:9px 15px;font-size:16px;border-radius:99px}.chips [aria-pressed=true]{background:var(--ink);color:#fff}
+.poster{border:3px solid var(--ink);background:#d9d4cc;height:212px;padding:16px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;border-radius:6px;overflow:hidden;color:#6d655f;font-size:12px}
+.poster.style{background:#22b8a7;color:#fff}.poster b{font:800 15px/1 "Baloo 2",sans-serif}.poster.style b{font-size:clamp(34px,10vw,50px);text-shadow:3px 3px 0 var(--ink)}.poster.style span{font:800 20px Nunito,sans-serif;background:var(--ink);padding:3px 14px;border-radius:99px}
+.word{background:var(--hot);color:#fff;border:3px solid var(--ink);border-radius:28px;padding:26px 20px;text-align:center;animation:pop .5s}.word h1{margin-bottom:8px}.word .mean{font:800 23px/1.25 "Baloo 2",sans-serif}
+.small{font-size:14px;line-height:1.4}
+.poke{display:block;width:124px;flex:none;background:none;border:0;padding:0;cursor:pointer;color:inherit}.poke svg{width:100%!important;display:block}.poke:active{transform:scale(.94);box-shadow:none!important}.hero.huge .poke{width:min(60vw,270px);margin:auto}.hero.small1 .poke{width:150px}
+.bar{display:flex;justify-content:space-between;font-weight:800;font-size:20px}.track{height:16px;border:3px solid var(--ink);border-radius:99px;overflow:hidden;background:#fff6;margin-top:-8px}.track i{display:block;height:100%;background:var(--hot)}.rate .sign{margin-top:0}.fast .opt{animation:none}
+.risk{background:var(--card);border:3px dashed var(--ink);border-radius:18px;padding:13px 16px}.risk b{display:block;font:800 20px 'Baloo 2',Nunito,sans-serif}
+.chat{display:flex;flex-direction:column;gap:10px}.msg{max-width:86%;align-self:flex-start;background:var(--card);border:3px solid var(--ink);border-radius:18px 18px 18px 4px;padding:9px 14px;animation:up .25s}.msg small{display:block;font-weight:800;font-size:13px}.msg.you{align-self:flex-end;background:var(--ink);color:#fff;border-radius:18px 18px 4px 18px}.msg.me,.msg.sys{max-width:100%;align-self:stretch;text-align:center;border-radius:12px;background:none;border-style:dashed}.msg.sys{background:#ffd53d;border-style:solid}.msg.kai{background:#8fe3ea}#pick .opt{animation-delay:0s}
+.score{text-align:center}.score h1{margin:2px 0}.log{margin:8px 0 0;padding-left:20px;display:grid;gap:12px;font-size:16px}summary{font:800 20px 'Baloo 2',Nunito,sans-serif;cursor:pointer;min-height:32px}.panel h3{font:800 23px/1.1 'Baloo 2',Nunito,sans-serif;margin:0 0 4px}.go small{display:block;font:600 15px Nunito,sans-serif}.opt:disabled{color:var(--ink);cursor:default}
+.chipbtn{font:800 15px Nunito,sans-serif;color:var(--ink);background:none;border:3px solid var(--ink);border-radius:99px;min-height:44px;padding:0 16px;margin-top:12px;cursor:pointer}[hidden]{display:none!important}.top:has([hidden]){justify-content:flex-end}
+.boo{position:fixed;inset:0;z-index:9;background:#2a1633;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}.boo.lit{background:#ff8fb8;color:var(--ink)}.boo.gold{background:#fff3a8}.dun{font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1;animation:shake .22s}.item svg{overflow:visible;width:min(56vw,230px);display:block;animation:rise .7s cubic-bezier(.2,1.5,.5,1)}.boo .big{font-size:24px}.boo .go{max-width:300px;margin-top:10px}
+@keyframes rise{from{transform:translateY(70vh)}}
+.toast{transform:translateY(0)}.pop .toast{animation:toast .9s cubic-bezier(.2,1.5,.5,1) both}.shake{animation:shake .4s}
+@keyframes toast{0%{transform:translateY(52px)}45%{transform:translateY(-34px)}100%{transform:translateY(0)}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}@keyframes pop{from{transform:scale(.86)}}@keyframes shake{25%{transform:translateX(-9px) rotate(-3deg)}75%{transform:translateX(9px) rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="app"><div class="head"><a class="brand" href="https://www.akamaiyouth.org/" target="_blank" rel="noopener" aria-label="Akamai Youth website, opens in a new tab"><b>Akamai Youth</b> AI Pathways · Beta</a><button id="quit" hidden>Quit</button></div><div class="top"><div class="dots" id="dots" role="img" aria-label="Progress"></div><button id="snd" aria-pressed="false">Sound off</button></div><main id="stage" tabindex="-1" aria-live="polite"></main><footer>© 2026 <a href="https://www.akamaiyouth.org/" target="_blank" rel="noopener">Akamai Youth</a>. All rights reserved. <a href="privacy.html">Privacy</a></footer></div>
+<script>{
+const $=s=>document.querySelector(s),stage=$('#stage');
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=a=>a[Math.random()*a.length|0];
+
+// ---------- content. First option is always the good one; the screen shuffles them.
+const S=t=>`<span class="sign">${t}</span>`;
+const STORIES=[
+ {a:{risk:'It’s the artist’s work. Using it without asking can cost them money, and you may have to take yours down.',q:`You find an epic dragon drawing online. The artist’s page says ${S('ASK FIRST')}`,g:'I already put it on 400 T-shirts.',o:[['Ask the artist first','She said yes! She even drew the dragon a tiny hat.'],['Flip it sideways. New art!','It’s the same dragon. Now it’s dizzy.'],['Use it and say nothing','The artist’s cousin goes to your school. Awkward.']]},
+  b:{q:`New dragon! This page says ${S('FREE TO USE, JUST CREDIT ME')}`,g:'Dragons are illegal. Run.',o:[['Use it and credit the artist','Easy. The artist loved it and shared your project.'],['Don’t touch it. Too risky!','The sign said FREE. The dragon feels rejected.'],['Use it, skip the credit','There was one rule. ONE.']]},
+  learn:'Same dragon, different sign. Always read the sign.'},
+ {a:{risk:'Your name, school and birthday can help someone guess your passwords, pretend to be you, or find you.',q:`WHICH SANDWICH ARE YOU? This quiz wants your ${S('full name, school and birthday')}`,g:'Give it everything. I must know my sandwich.',o:[['Nope out of there','Smart escape. Also, you’re a grilled cheese. No birthday needed.'],['Fill it in. I need answers','You’re a tuna melt. You also get 90 emails a day now.'],['Use my friend’s info','Your friend is now the tuna melt. They are not thrilled.']]},
+  b:{q:`Another sandwich quiz. This one only asks: ${S('CRUNCHY OR SMOOTH?')}`,g:'It’s a trap. Peanut butter is watching.',o:[['Play it','Crunchy. Bold choice. No private info, no problem.'],['Run away screaming','You ran from peanut butter. It had one question.'],['Play it, and add my address to help','Nobody asked! Now Glitch is mailing you toast.']]},
+  learn:'Quizzes are fine. Handing over private info isn’t.'},
+ {a:{risk:'You could get a zero. You’d also miss the practice you need for the next one.',q:`Essay due tomorrow. Your teacher says ${S('NO AI ON THIS ONE')}`,g:'Step aside. I was born to essay.',o:[['Write it myself, messy is fine','Messy, and all yours. Your squirrel joke got a smiley face.'],['Let Glitch write it','Five pages about toast. It was a history essay.'],['Let Glitch write it, add typos','Now it’s five pages about tosat.']]},
+  b:{q:`New essay. Your teacher says ${S('AI IS OK FOR IDEAS. TELL ME HOW YOU USED IT')}`,g:'Tell no one about us.',o:[['Get ideas, write it, say AI helped','Good ideas, your words, zero drama.'],['Get ideas, but hide it','It was allowed! You’re sneaking through an open door.'],['Copy Glitch’s whole answer','It starts with “As a toaster, I believe…” Busted.']]},
+  learn:'The rule can change each time. Check it, then be honest.'},
+ {a:{risk:'They could get teased for weeks, and they may stop trusting you with things.',q:`You have a photo of your friend mid-sneeze. They said ${S('PLEASE DON’T POST IT')}`,g:'Post it. Sneezes belong to the world.',o:[['Don’t post it. Post my own goofy face','Your goofy face is a hit. Your friend owes you one.'],['Post it. It’s funny','One person isn’t laughing. Guess who.'],['Only send it to five people','Five people know other people. The sneeze is everywhere.']]},
+  b:{q:`Your friend made a potato picture of themselves. They said ${S('OK FOR OUR GROUP CHAT ONLY')}`,g:'Billboards. Think bigger.',o:[['Share it in the group chat only','Potato delivered. Friendship upgraded.'],['Post it everywhere. Too good!','They said group chat. The potato has 3,000 views.'],['Refuse. Potatoes are trouble','They said yes to the chat! They look so sad. And starchy.']]},
+  learn:'They get to decide. Yes to one place isn’t yes to everywhere.'}];
+const GROWN=[
+ {q:`A text from “your bank” says ${S('CLICK NOW OR LOSE YOUR ACCOUNT')}`,g:'Click it. I always click it.',o:[['Call the number on my card','Your bank says hi. They never texted you.'],['Click it, but carefully','There is no careful click. You now own 11 timeshares.'],['Reply STOP','You just told a scammer your phone works. They’re thrilled.']]},
+ {q:`A caller sounds exactly like your kid: ${S('SEND GIFT CARDS. TELL NO ONE')}`,g:'Buy extra. I like gift cards.',o:[['Hang up and call my kid','Your kid is on the couch eating cereal. AI can copy a voice.'],['Send them. That’s my baby!','Your baby is on the couch eating cereal, very confused.'],['Ask if they take coupons','Respect. Still a scam.']]},
+ {q:`In a video, a famous actor is selling ${S('MIRACLE KNEE CREAM')}`,g:'My knees have never felt better. I have no knees.',o:[['Check the actor’s official page','Not one word about knees. The video was fake.'],['Buy two. My knees hurt','It’s mayonnaise.'],['Send it to the whole family','Aunty bought six. It’s mayonnaise.']]}];
+const CARDS=[['I like drawing sharks',1],['I’m stuck on fractions',1],['Tell me a joke about cheese',1],['My story needs a villain',1],['What rhymes with “orange”?',1],['Teach me a card trick',1],
+ ['My home address',0,'A stranger could show up, or figure out when nobody’s home.'],['My password',0,'Someone could log in as you, message your friends, and lock you out.'],['My friend’s phone number',0,'Strangers could call or text them. It’s also theirs to share, not yours.'],['A photo of my school ID',0,'It shows your name, face and school. That can be enough to find you or pretend to be you.'],['My mom’s credit card',0,'Someone could buy things with it, and she’d get the bill.'],['My full class schedule',0,'It tells a stranger where you’ll be, and when.']];
+const FIBS=[
+ {t:'octopuses',f:['They weave tiny seaweed beds.','They have three hearts.','Their blood is blue.']},
+ {t:'space',f:['You can hear a balloon pop on the Moon.','Venus spins slower than it circles the Sun.','Saturn is less dense than water.']},
+ {t:'Hawaiʻi',f:['Honolulu stoplights have a surfer color.','The state fish is the humuhumunukunukuāpuaʻa.','From base to peak, Mauna Kea is taller than Everest.']},
+ {t:'food',f:['A dentist invented carrots in 1952.','To a scientist, a banana is a berry.','To a scientist, a strawberry isn’t a berry.']}];
+const JOBS=[['dog wash','DOG WASH!'],['taco night','TACO NIGHT!'],['beach cleanup','BEACH CLEANUP!'],['robot contest','ROBOT CONTEST!']];
+
+// ---------- question bank: [points level 1-3, topic, question, [right, wrong, wrong], why, joke when wrong]
+// Add new ones at the END. Saved progress remembers questions by position.
+const BANK=[
+[1,'scam','A text says you won a free phone. Just pay $5 for shipping. What is it?',['A scam','A very nice phone','My lucky day'],'Real prizes don’t charge you to collect them.','Your $5 is on a boat now. Alone.'],
+[1,'private','Which password is hardest to guess?',['otter-skates-at-noon','Password12345678!','MyDogBiscuit2015'],'A few random words make a long password you can remember.','A hacker guessed it while eating a sandwich.'],
+[1,'scam','Phishing is when someone…',['Tricks you into giving up info','Steals your actual fish tank','Watches you go fishing online'],'The fake message is the bait. Your info is the catch.','The fish are fine. Your password isn’t.'],
+[1,'facts','An AI says something false but sounds super sure. People call that a…',['Hallucination','Hiccup','Toastastrophe'],'AI can make things up without knowing it.','I like my word better too. Still wrong.'],
+[1,'ai','A prompt is…',['What you type to ask an AI','A robot that is always on time','A tiny snack for computers'],'Clearer prompts usually get better answers.','I did ask for a snack once. Nobody came.'],
+[1,'private','Where should your passwords live?',['In a password manager','On a sticky note','In the group chat'],'It’s an app that locks them up and remembers them for you.','Your whole group chat is logged in as you now.'],
+[1,'private','Someone you met in a game asks what school you go to.',['Don’t tell them','Tell them, they seem nice','Send them a map'],'Nice strangers are still strangers. If they keep asking, tell an adult you trust.','Too much info! Even I don’t know your school.'],
+[1,'scam','An email from your “teacher” has a weird link and your name spelled wrong.',['Ask the teacher in person','Click the link to be polite','Forward it to the whole class'],'Check with the real person, not the message.','Being polite to a scam is still clicking a scam.'],
+[1,'fair','Your friend left their account open on the library computer.',['Log them out','Post something funny','Peek at their messages'],'That’s what you’d want them to do for you.','Funny for nine seconds. Then very much not.'],
+[1,'facts','You see a wild headline. What’s first?',['See who else reports it','Share it before anyone else','Believe it twice as hard'],'If it’s true and it’s big, others will have it too.','You are now the source of the nonsense.'],
+[1,'ai','Can a chatbot be wrong?',['Yes, so check it','Never, it’s a computer','Only on Tuesdays'],'It can be helpful and wrong in the same sentence.','It’s not Tuesday and I’m wrong right now.'],
+[1,'private','Your phone’s Settings says an update is ready.',['Install it','Ignore it until 2040','Hide the phone'],'Updates fix holes that attackers use.','Your phone can still see you.'],
+[1,'fair','AI helped with your project, and your teacher allows that. You should…',['Say which part it did','Hope that nobody asks','Say a ghost helped you'],'Being open about it keeps everyone’s trust.','The ghost would like some credit too.'],
+[1,'scam','A pop-up screams: YOUR PHONE HAS 47 VIRUSES!',['Close it','Tap FIX NOW','Apologize to the phone'],'A web page can’t scan your phone like that. The scare is the trick.','FIX NOW fixed nothing. Now you have 48.'],
+[1,'ai','Which job is a good fit for a chatbot?',['Giving you story ideas','Knowing what you ate today','Hugging your grandma'],'It’s good with words. It doesn’t know your life.','I have no arms. This is a sore subject.'],
+[1,'private','Malware is…',['Software made to do harm','Clothes from the mall','A very grumpy keyboard'],'Viruses and spyware are both kinds of malware.','Those are nice pants, though.'],
+[2,'private','Two-factor login asks for your password and…',['A second proof it’s you','The same password again','Your favorite color, twice'],'It might be a code or a tap on your phone. A stolen password alone isn’t enough.','Typing it twice doesn’t make it stronger.'],
+[2,'scam','A text says: “This is support. Read me the code we just sent you.”',['Keep the code to myself','Read it, they’re support','Read it, but very slowly'],'That code opens your account. Real support won’t ask for it.','They typed as slowly as you talked. They’re in.'],
+[2,'scam','A store’s real site is coolshoes.example. Which link is the fake?',['coolshoes.win-big.example','shop.coolshoes.example','coolshoes.example/sale'],'Look at the end of the name, just before the first slash. “win-big” owns that one.','Sneaky, right? Read it from the end.'],
+[2,'facts','A deepfake is…',['A fake video or voice','A lie told underwater','A really old photograph'],'AI can copy a face or a voice. Check with the person or an official source.','Glub glub. That’s “nope” in fish.'],
+[2,'facts','AI gives you a great quote from a scientist. Before you use it…',['Find where they said it','Ask the same AI if it’s sure','Check that it sounds smart'],'Asking the same AI again isn’t proof. Find the original.','I’m always sure. That’s the problem.'],
+[2,'ai','The AI’s answer is too hard to read. Best next prompt?',['Explain it simply, with an example','Wrong! Do it better this time!!','Make it good and also nicer'],'Say what you need changed.','I made it nicer. It’s still confusing. Have a lovely day.'],
+[2,'ai','Training data is…',['The examples an AI learned from','A gym schedule for strong robots','Your phone’s battery history'],'AI finds patterns in those examples.','I do lift. Mostly bread.'],
+[2,'ai','An AI has only seen photos of cats. You show it a dog. It might say…',['“Weird cat.”','“Good boy!”','“I quit.”'],'AI leans on what it has already seen. That’s one way bias sneaks in.','The dog took it well.'],
+[2,'private','A flashlight app wants your contacts, location and microphone.',['Say no, or find another app','Say yes, because it’s very dark','Only let it have your contacts'],'Ask yourself what the app needs to do its job.','It’s a light. Who is it calling?'],
+[2,'scam','Which line do scammers love most?',['“Hurry! Act right now!”','“Take all the time you need.”','“Ask an adult about it first.”'],'Rushing you stops you from thinking.','If only scammers were that thoughtful.'],
+[2,'fair','A song says “free to download.” Can you put it in your video?',['Check the license first','Yes, free means free','Yes, if it’s a short video'],'Free to download isn’t always free to reuse.','The singer has entered the chat.'],
+[2,'fair','A friend wants to use AI to make a fake picture of a classmate.',['Say no, and say why','Make it, but flattering','Make it, but don’t post it'],'Fake pictures of real people can really hurt them. If one is going around, tell an adult you trust.','Pictures like that always get out.'],
+[2,'private','You use one password everywhere. One site gets hacked. Now…',['They can try it on all my accounts','Only that one site has a problem','The other sites get jealous'],'Use a different password for each account.','One key. Every door. Oops.'],
+[2,'facts','A photo shows a shark swimming down the freeway.',['Find where it first came from','Cancel beach and freeway day','Share it as a traffic warning'],'Search for the image. Old and edited photos come back again and again.','The shark was not in the carpool lane.'],
+[2,'ai','Which one is OK to paste into an AI chat?',['My story about a haunted rice cooker','My friend’s private health news','My family’s letter from the bank'],'Other people’s private news isn’t yours to paste.','That was private! The rice cooker said it was fine.'],
+[2,'private','Ransomware…',['Locks your files and demands money','Guards your computer for a fee','Sells software in a loud voice'],'Backups help, because you can restore your files.','It’s less “guard” and more “kidnapper.”'],
+[3,'scam','Your friend’s account messages: “Send me the code you’re about to get!”',['Call them another way','Send it, it’s my friend','Reply: is this really you?'],'If the account was stolen, the thief is the one replying.','“Yes, it’s really me,” said the thief.'],
+[3,'scam','Social engineering means…',['Hacking people, not computers','Building robots with friends','Repairing a social media app'],'It’s tricking someone into helping the attacker.','Fun project. Not the answer.'],
+[3,'scam','What’s the strongest sign of a scam?',['It wants speed and secrecy','It has a spelling mistake','It arrived late at night'],'AI writes perfect spelling now. Pressure and secrets are better clues.','Plenty of honest people can’t spell.'],
+[3,'facts','Three websites share a fact. All three got it from one blog. How many sources is that?',['One','Two','Three'],'Copies don’t count. Follow it back to the start.','That’s one blog in three hats.'],
+[3,'facts','AI gives you a link as proof. What should you do?',['Open it and read what it says','Trust it if it looks official','Trust it if the link works'],'AI can invent links, or point to real pages that say something else.','The link works! It’s a soup recipe.'],
+[3,'facts','A chatbot without web search tells you about news from this morning. Careful, because…',['It probably hasn’t seen it','News is too short for AI','Chatbots sleep until noon'],'Without search, it only knows what it learned in training.','I do sleep until noon. Unrelated.'],
+[3,'ai','Why might a chatbot answer the same question two ways?',['It builds answers from likely words','It didn’t study for the question','Two people are typing the answers'],'It predicts what comes next, so the wording and even the facts can change.','If there are two of us in here, I want my own toast.'],
+[3,'ai','AI picks new team captains by copying past choices. Every past captain was tall. What could go wrong?',['It keeps choosing tall people','It picks way too many captains','It picks itself as captain'],'Old patterns can become unfair rules. That’s bias.','Captain Toaster does sound good.'],
+[3,'ai','Prompt injection is when…',['Hidden text gives an AI new orders','Somebody types a prompt too fast','A robot finally gets its flu shot'],'The AI may follow instructions buried in a page or file.','It was very brave about the flu shot.'],
+[3,'ai','You ask AI to sum up a web page. It says, “Also, buy ToastCoin!” What now?',['Check the page myself','Buy one, just to be safe','Trust it, it read the page'],'Something on the page may have steered the AI.','ToastCoin is down 100%. I’m ruined.'],
+[3,'private','Which three photo details could give away where you live?',['Team shirt, street sign, bus stop','Favorite color, snack and song','A drawing, a joke and a recipe'],'Small clues add up.','Nobody ever found a house using a recipe.'],
+[3,'private','You delete an embarrassing post after an hour.',['Someone may still have a copy','It’s gone from the internet','It’s gone if it had no likes'],'Screenshots are fast. Pause before you post.','Your cousin has it. Your cousin always has it.'],
+[3,'private','A site you use gets hacked. What’s the best first move?',['Change that password everywhere','Delete my browser history','Wait for the site to call me'],'Then turn on two-factor login.','Still waiting. So is the hacker.'],
+[3,'fair','Your team used a song without permission. The show is tomorrow.',['Swap the song, tell the team why','Play the song, but quieter','Blame the AI if someone asks'],'Fixing it late is better than hiding it.','I get blamed for everything.'],
+[3,'fair','AI wrote code that works, but you can’t explain it. Before you share it…',['Learn what it does, and test it','Share it, since it already works','Add notes so it looks like mine'],'If you share it, you’re responsible for it.','It works! It also emails your homework to a zoo.'],
+[3,'scam','Your “uncle” calls crying and needs money. It sounds just like him.',['Hang up and call his real number','Ask for his middle name to check','Send half now and half later'],'Voices can be copied, and facts about him can be found online.','That was half too much.'],
+[3,'private','A passkey…',['Lets your device log you in safely','Opens every door at your school','Is a password with extra letters'],'There’s no password to steal or type into a fake site.','The janitor would like a word.'],
+[4,'private','A site salts every password hash. What does that stop?',['One precomputed table cracking them all','Somebody guessing one weak password','Employees being fooled by a phishing email'],'Equal passwords get different hashes. Slowing down guesses takes a slow hash, like Argon2 or bcrypt.','Delicious, but no.'],
+[4,'scam','Why won’t a passkey work on a look-alike site?',['It’s tied to the real site’s domain','It changes itself every 30 seconds','It’s much longer than any password'],'The browser won’t offer it to a different domain, even if you’re fooled.','You’re thinking of authenticator codes.'],
+[4,'scam','What does the lock icon in a browser actually tell you?',['My connection to that domain is encrypted','The company behind the site is honest','The page has been scanned for malware'],'Scam sites can get a certificate too. The lock says nothing about who they are.','Crooks have locks as well.'],
+[4,'ai','You set a language model’s temperature to 0. What do you get?',['Less randomness, not more truth','Answers that are always factual','A slower but smarter model'],'It picks its likeliest words. Likely can still be wrong.','At 0 I just make cold bread.'],
+[4,'ai','What does retrieval-augmented generation (RAG) do?',['Finds documents, then answers with them','Retrains the model after every question','Guarantees there are no made-up answers'],'It gives the model sources to work from. It can still misread them.','I use rags for crumbs.'],
+[4,'private','What’s the best main defense against SQL injection?',['Parameterized queries','Hiding error messages','A longer database password'],'They keep user input as data, so it never runs as a command.','Hiding the error just hides the error.'],
+[4,'facts','1 in 1,000 people has a condition. A test is right 99% of the time, sick or well. You test positive. What are the odds you have it?',['About 9%','About 50%','About 99%'],'In 100,000 people, 99 are true positives and 999 are false alarms. 99 out of 1,098 is about 9%.','Don’t feel bad. Almost everyone misses this.'],
+[4,'ai','A fraud detector is 99.9% accurate. 1 in 1,000 purchases is fraud. Why isn’t that impressive?',['Always saying “not fraud” scores the same','99.9% is always rounded up from 99%','Fraud can’t be measured with numbers'],'With rare events, accuracy hides the misses. Look at how much fraud it actually catches.','I’m 99.9% accurate at not being a fridge.'],
+[4,'ai','Overfitting means a model…',['Aces its training data, flops on new data','Is too large to fit in the memory it has','Was trained on far too many examples'],'It memorized the examples and missed the pattern. More varied data usually helps.','I overfit one bagel. Once.'],
+[4,'scam','What is an MFA fatigue attack?',['Spamming login prompts until you tap yes','Waiting until an old login code expires','Guessing codes until the server gets tired'],'If you get prompts you didn’t ask for, deny them and change your password.','The server never gets tired. You do.'],
+[4,'scam','A SIM swap attack defeats which kind of two-factor login?',['Codes sent by text message','Codes from an authenticator app','A hardware security key'],'The attacker moves your phone number to their SIM. The other two don’t depend on your number.','That one doesn’t care about your number.'],
+[4,'facts','A download’s SHA-256 matches the one posted on the same website. What does that prove?',['It’s the file that site meant to post','It’s safe and free of malware','It was written by the real author'],'If the site was hacked, both could be swapped. A signature checked with a trusted key is stronger.','A hacker can copy and paste too.'],
+[4,'private','Kai needs to get a secret message only Kai can read. What do you encrypt it with?',['Kai’s public key','Kai’s private key','My own private key'],'Only Kai’s private key can open it, and Kai never shares that.','If you have Kai’s private key, we have other problems.'],
+[4,'scam','What makes a flaw a “zero-day”?',['Attackers have it before there’s a fix','It wipes a computer within one day','It was found on a product’s first day'],'The maker has had zero days to fix it.','Good guess. Wrong calendar.'],
+[4,'scam','What is a homograph attack?',['Look-alike letters in a web address','Two viruses with the exact same name','A fake graph in a phishing report'],'A Cyrillic “а” looks just like a Latin “a,” but it leads to a different site.','The graph was lovely, though.'],
+[4,'ai','Why have chatbots struggled to count the letters in a word?',['They read chunks of text, not letters','They were never shown any spelling','They skip any word that looks boring'],'Those chunks are called tokens. The model may never “see” single letters.','How many Rs in “toaster”? Don’t rush me.'],
+[4,'private','What does differential privacy do?',['Adds noise so no one person stands out','Removes the names and calls it private','Locks each row with a different password'],'Removing names often isn’t enough. People can be re-identified from what’s left.','Famous last words.'],
+[4,'ai','What is data poisoning?',['Slipping bad examples into training data','Deleting the data after it’s been used','Training on data that’s a few years old'],'The model learns the attacker’s lesson along with everything else.','That’s just stale. I know stale.'],
+[4,'private','Which is harder to crack by guessing?',['6 random words from a 7,776-word list','8 random keyboard characters','Neither, they’re about the same'],'7,776⁶ is about 30 million times bigger than 95⁸. Random is the key word.','Math is rude like that.'],
+[4,'private','You’re on a VPN at a cafe. Who can still see which sites you visit?',['The VPN company','The cafe’s Wi-Fi owner','Your home internet provider'],'A VPN moves your trust. It doesn’t remove the need for it.','They just see you talking to a VPN. And eating a scone.']
+].map(([d,t,q,o,why,joke],n)=>({id:n,d,t,q,why,o:o.map((x,k)=>[x,k?joke:''])}));
+
+// What could really happen, by question position. Shown after the answer, right or wrong.
+const RISK={"0": "To pay the $5, you type in a card number. Now they have the card.",
+"1": "Once they guess it, they can read your messages, pretend to be you, and lock you out.",
+"2": "With your login, they can take over your account and fool your friends next.",
+"5": "Anyone who sees that note or chat could log in as you.",
+"6": "Your school plus your first name or a photo can be enough for a stranger to find you in real life.",
+"7": "The link can open a fake login page that copies your password.",
+"8": "A joke post could cost them friends, or get them in trouble for something they never said.",
+"9": "False stories can scare people or hurt someone’s reputation, and they’re hard to take back.",
+"11": "Without it, a known hole stays open, and attackers look for phones that haven’t updated.",
+"13": "FIX NOW might install the very thing it warned you about, or ask for a card number.",
+"15": "It can steal passwords, record what you type, or wreck your files.",
+"16": "Without it, one stolen password is all someone needs.",
+"17": "With that code, they can get in, change your password, and lock you out of your own account.",
+"18": "The fake shop looks real. You pay, nothing comes, and they keep your card number.",
+"19": "A fake video can make it look like someone said something awful. A fake voice can trick a family into sending money.",
+"24": "Your contacts are everyone you know. Your location can show where you live and go to school.",
+"25": "When you rush, you might pay, click or share before you notice the trick.",
+"27": "They could be bullied over something that never happened. You could be in serious trouble, even if you meant it as a joke.",
+"28": "One leak could open your email, games and photos. From your email, they can reset the rest.",
+"30": "Chats can be saved, and other people might see them. You can’t un-share someone else’s secret.",
+"31": "You could lose every photo and school file. Paying doesn’t guarantee you’ll get them back.",
+"32": "That code could be the key to YOUR account. Send it, and yours could be stolen next.",
+"33": "One friendly chat can get someone to hand over what a hacker couldn’t break into.",
+"34": "Secrecy keeps you away from people who’d spot the trick. If a stranger says “don’t tell anyone,” tell someone.",
+"42": "Someone could work out your school, your street and when you’re there, and you never told them a thing.",
+"43": "A copy can turn up years later, in front of a new school, team or boss.",
+"44": "Thieves take leaked passwords and try them on other sites.",
+"47": "Money sent by gift card or transfer can be very hard to get back."};
+const risk=t=>t?`<div class="risk"><b>What could happen?</b> ${t}</div>`:'';
+const HELP='<div class="panel"><h3>Already shared something?</h3><p>It happens to lots of people. Tell an adult you trust right away. Change the password if it was one, and block anyone who’s bugging you. Asking for help is the smart move, not the embarrassing one.</p></div>';
+
+// ---------- Glitch the toaster
+const FACE={smug:['M66 98q9-9 18 0M116 98q9-9 18 0','M80 124q22 14 42-6'],happy:['M64 100q11-16 22 0M114 100q11-16 22 0','M74 116q26 30 52 0z'],oops:['M66 90l16 16m0-16l-16 16M118 90l16 16m0-16l-16 16','M80 128q10-12 20 0t20 0'],wow:['M76 86a11 11 0 1 0 .1 0M124 86a11 11 0 1 0 .1 0','M100 114a10 11 0 1 0 .1 0z']};
+const glitch=(m='smug',pop)=>`<button class="poke" aria-label="Poke Glitch the toaster"><svg viewBox="0 0 200 190" class="${pop?'pop':''}" aria-hidden="true"><g class="toast"><path d="M62 70V28q-9-22 16-22h44q25 0 16 22v42z" fill="${m==='oops'?'#4a3640':'#f2a33c'}" stroke="#2a1633" stroke-width="6"/><path d="M78 52V30q0-9 9-9h26q9 0 9 9v22" fill="none" stroke="${m==='oops'?'#6d5560':'#ffd58a'}" stroke-width="7" stroke-linecap="round"/></g><path d="M44 172v12M156 172v12" stroke="#2a1633" stroke-width="12" stroke-linecap="round"/><rect x="18" y="56" width="164" height="118" rx="34" fill="#35c4d7" stroke="#2a1633" stroke-width="6"/><path d="M54 62h92" stroke="#2a1633" stroke-width="9" stroke-linecap="round"/><rect x="42" y="78" width="116" height="68" rx="20" fill="#fffdf6" stroke="#2a1633" stroke-width="5"/><g fill="none" stroke="#2a1633" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="${FACE[m][0]}"/><path d="${FACE[m][1]}" fill="${m==='happy'||m==='wow'?'#ff5436':'none'}"/></g><path d="M182 104h10v22" fill="none" stroke="#2a1633" stroke-width="7" stroke-linecap="round"/><circle cx="192" cy="130" r="7" fill="#ff5436" stroke="#2a1633" stroke-width="4"/></svg></button>`;
+const says=(m,t,pop)=>`<div class="hero">${glitch(m,pop)}<div class="say">${t}</div></div>`;
+
+// ---------- sound: original effects made from simple tones. Off until asked for.
+let ac=null,sound=false;
+const tone=(a,b,len,{type='square',vol=.06,at=0}={})=>{if(!sound)return;try{ac=ac||new AudioContext();if(ac.state==='suspended')ac.resume();const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+at;o.type=type;o.frequency.setValueAtTime(a,t);o.frequency.exponentialRampToValueAtTime(Math.max(20,b),t+len);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+len);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+len+.02)}catch{}};
+const thud=(len=.12,vol=.12,at=0,cut=900)=>{if(!sound)return;try{ac=ac||new AudioContext();const n=ac.createBufferSource(),b=ac.createBuffer(1,ac.sampleRate*len,ac.sampleRate),d=b.getChannelData(0),f=ac.createBiquadFilter(),g=ac.createGain();for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*(1-i/d.length);f.type='lowpass';f.frequency.value=cut;g.gain.value=vol;n.buffer=b;n.connect(f).connect(g).connect(ac.destination);n.start(ac.currentTime+at)}catch{}};
+let arcade=false;
+const sfx={
+  tap(){tone(240,150,.06,{type:'triangle',vol:.14});thud(.05,.1,0,700)},
+  right(n=1){if(arcade){tone(1500,240,.16,{type:'sawtooth',vol:.05});tone(1500,240,.16,{type:'sawtooth',vol:.05,at:.13});return}const r=1.0595**Math.min(n,10);tone(587*r,587*r,.09,{type:'triangle',vol:.16});tone(880*r,900*r,.24,{type:'triangle',vol:.16,at:.085})},
+  wrong(){if(arcade){for(let k=0;k<3;k++){tone(210,420,.07,{vol:.05,at:k*.16});tone(420,210,.07,{vol:.05,at:k*.16+.075})}return}tone(330,290,.2,{type:'sawtooth',vol:.05});tone(262,110,.5,{type:'sawtooth',vol:.05,at:.2})},
+  boing(){tone(150,520,.11,{type:'sine',vol:.2});tone(520,190,.2,{type:'sine',vol:.16,at:.1})},
+  sproing(){tone(130,980,.18,{type:'triangle',vol:.18});thud(.14,.22,.34,500)},
+  dun(k){tone(82,78,.15,{type:'sawtooth',vol:.13});tone(98,92,.17,{type:'sawtooth',vol:.13,at:Math.max(.1,.27-k*.04)})},
+  win(){[392,523,494,659,784].forEach((f,i)=>tone(f,f,i===4?.5:.12,{type:'triangle',vol:.16,at:i*.115}));thud(.3,.16,.46,1400)},
+  gold(){for(let i=0;i<9;i++)tone(700*1.13**i,720*1.13**i,.16,{type:'sine',vol:.1,at:i*.055});thud(.4,.1,.5,5000)},
+  warp(){tone(90,1400,.38,{type:'sawtooth',vol:.04});tone(95,1500,.38,{type:'square',vol:.03})}
+};
+const beep=(...n)=>n.length===3?sfx.right():n.length===4?sfx.win():n.length===1?(n[0]>300?sfx.tap():sfx.wrong()):sfx.wrong();
+const setSound=v=>{sound=v;$('#snd').textContent=v?'Sound on':'Sound off';$('#snd').setAttribute('aria-pressed',v);if(v)sfx.right(3)};
+$('#snd').onclick=()=>setSound(!sound);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.matches('.go,.chips button'))sfx.tap()});
+
+// ---------- game
+const BG=['#ffd53d','#8fe3ea','#ffb3cf','#c9b8ff','#b6ec8b'];
+let score=[],at=0,deck=[],lastStory=-1,lastFib=-1,lastJob=-1;
+const other=(list,last)=>{let n;do n=Math.random()*list.length|0;while(n===last);return n};
+const dots=()=>{$('#dots').innerHTML=[...deck.keys()].map(i=>`<i class="${i<score.length?(score[i]?'y':'n'):i===at?'now':''}"></i>`).join('');$('#dots').setAttribute('aria-label',deck.length?`Round ${Math.min(at+1,deck.length)} of ${deck.length}, ${score.filter(Boolean).length} caught`:'Not started')};
+const show=(h,bg)=>{corner('Quit',()=>leave());stage.innerHTML=h;document.body.style.background=bg;dots();scrollTo(0,0);stage.focus({preventScroll:true})};
+const next=ok=>{score.push(ok);at++;at<deck.length?deck[at]():deck.length===3?grownEnd():end()};
+const addGo=(label,f)=>{const b=document.createElement('button');b.className='go';b.textContent=label;b.onclick=f;stage.append(b);b.scrollIntoView({block:'nearest',behavior:'smooth'})};
+
+function start(){
+  arcade=false;stopRun();  score=[];at=0;deck=[];lastStory=other(STORIES,lastStory);lastFib=other(FIBS,lastFib);lastJob=other(JOBS,lastJob);
+  const s=STORIES[lastStory];
+  deck=[()=>story(s.a),()=>sort(),()=>fib(FIBS[lastFib]),()=>build(JOBS[lastJob]),()=>story(s.b,s.learn)];
+  deck[0]();
+}
+function story(x,learn){
+  let first=true,teased=false,ready=0;
+  const draw=()=>{
+    show(`${learn?'<h2>Plot twist!</h2>':''}<h2>${x.q}</h2>${says('smug',`“${x.g}”`)}<div class="opts">${mix(x.o).map(o=>`<button class="opt">${o[0]}</button>`).join('')}</div>`,BG[at]);
+    ready=performance.now()+700;
+    stage.querySelectorAll('.opt').forEach(b=>b.onclick=()=>tap(b));
+  };
+  const tap=b=>{
+    const now=performance.now();if(now<ready)return;
+    if(!teased&&now-ready<900){teased=true;sfx.boing();draw();stage.querySelector('.hero').outerHTML=says('wow','Whoa, turbo thumbs! I shuffled the answers. Try using your eyes.',1);return}
+    const o=x.o.find(o=>o[0]===b.textContent),ok=o===x.o[0];
+    stage.querySelector('.hero').outerHTML=says(ok?'happy':'oops',o[1],1);
+    if(ok){beep(520,660,880);b.classList.add('good');stage.querySelectorAll('.opt').forEach(c=>{c.disabled=true;if(c!==b)c.remove()});
+      stage.insertAdjacentHTML('beforeend',learn?`<p><b>${learn}</b></p>`:risk(x.risk));addGo(first?'Caught it. Next!':'Got there. Next!',()=>next(first))}
+    else{beep(200,140);first=false;b.classList.add('bad');b.disabled=true;stage.querySelector('.hero').classList.add('shake')}
+  };
+  draw();
+}
+function sort(){
+  const cards=mix([...mix(CARDS.filter(c=>c[1])).slice(0,3),...mix(CARDS.filter(c=>!c[1])).slice(0,3)]);let n=0,good=0,busy=false;
+  show(`<h2>Would you tell this to an AI chatbot?</h2><div id="slot"></div><div class="two"><button class="opt" data-v="1">Sure!</button><button class="opt" data-v="0">No way</button></div><p id="tally"></p>`,BG[at]);
+  const card=()=>{$('#slot').innerHTML=`<div class="flip"><span class="big" style="font-size:29px">${cards[n][0]}</span></div>`;$('#tally').textContent=`${n+1} of ${cards.length}`;busy=false};
+  stage.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{
+    if(busy)return;busy=true;const ok=+b.dataset.v===cards[n][1];good+=ok;ok?beep(660):beep(160);
+    const f=stage.querySelector('.flip');f.classList.add(ok?'y':'n');f.innerHTML=`<span class="big" style="font-size:25px">${ok?pick(['Yep!','Nice.','Too easy.','Toasty!']):cards[n][1]?'That one’s safe to share!':'Nooo! That’s private.'}</span>`;
+    const on=()=>{if(++n<cards.length)card();else done()};if(!ok&&!cards[n][1]){stage.querySelector('.two').hidden=true;$('#tally').innerHTML=risk(cards[n][2]);const g=document.createElement('button');g.className='go';g.textContent='Got it';g.onclick=()=>{g.remove();stage.querySelector('.two').hidden=false;on()};stage.append(g);return}
+    setTimeout(on,ok?520:1150)});
+  const done=()=>{const ok=good>=5;show(`${says(ok?'happy':'oops',ok?`${good} out of 6! Your secrets are safe from me. I was going to put them on toast.`:`${good} out of 6. I now know a bit too much about you.`,1)}<h2>If you wouldn’t shout it in a food court, don’t type it to a bot.</h2><p>Chats can be saved, and other people might see them.</p><div class="panel"><h3>Why keep these quiet?</h3><ul class="log">${cards.filter(c=>!c[1]).map(c=>`<li><b>${c[0]}</b><br>${c[2]}</li>`).join('')}</ul></div>${ok?'':HELP}`,BG[at]);addGo('Next!',()=>next(ok))};
+  card();
+}
+function fib(x){
+  let first=true;
+  show(`<h2>One of these is totally made up. Tap the fib.</h2>${says('smug',`“I know everything about ${x.t}. Trust me. I’m a toaster.”`)}<div class="opts">${mix(x.f).map(t=>`<button class="opt">${t}</button>`).join('')}</div>`,BG[at]);
+  const t0=performance.now()+500;
+  stage.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    if(performance.now()<t0)return;const ok=b.textContent===x.f[0];
+    stage.querySelector('.hero').outerHTML=says(ok?'wow':'happy',ok?'OK, I made that up. But I said it SO confidently.':'Ha! That one’s actually true. Weird, right?',1);
+    if(ok){beep(520,660,880);b.classList.add('good');stage.querySelectorAll('.opt').forEach(c=>c.disabled=true);stage.insertAdjacentHTML('beforeend','<p><b>AI can sound sure and still be wrong. Look it up somewhere real.</b></p>');addGo('Next!',()=>next(first))}
+    else{beep(200,140);first=false;b.classList.add('bad');b.disabled=true}});
+}
+function build(j){
+  const chips=mix([[`It’s for a ${j[0]}`,'what'],['Saturday at 10 am','when'],['Bright colors, giant letters','style'],['Make it good',''],['PLEASE???',''],['You know what I mean','']]),on=new Set();let tries=0;
+  show(`<h2>Glitch is making your ${j[0]} poster. Give it 3 clues.</h2><div class="poster"><b>poster</b><span>(this is all Glitch came up with)</span></div><p id="talk"><b>Tap 3, then toast it.</b></p><div class="chips">${chips.map((c,i)=>`<button class="opt" aria-pressed="false" data-i="${i}">${c[0]}</button>`).join('')}</div><button class="go" id="bake" disabled>Toast it!</button>`,BG[at]);
+  stage.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{const i=b.dataset.i;if(on.has(i))on.delete(i);else if(on.size<3)on.add(i);b.setAttribute('aria-pressed',on.has(i));$('#bake').disabled=on.size!==3;0});
+  $('#bake').onclick=()=>{
+    tries++;const has=k=>[...on].some(i=>chips[i][1]===k),p=stage.querySelector('.poster'),ok=has('what')&&has('when')&&has('style');
+    p.className='poster'+(has('style')?' style':'');p.innerHTML=`<b>${has('what')?j[1]:'THING HAPPENING'}</b><span>${has('when')?'Saturday, 10 am':'Time: yes'}</span>`;
+    $('#talk').innerHTML=`<b>${ok?'Whoa. That’s a real poster. I’m a genius! (You did that.)':!has('what')?'“Thing happening.” I guessed. What IS it?':!has('when')?'People showed up at 3 in the morning. When is it?':'It’s very beige. How should it look?'}</b>`;
+    if(ok){beep(520,660,880);$('.chips').remove();$('#bake').remove();stage.insertAdjacentHTML('beforeend','<p><b>AI can’t read your mind. Real details beat “please.”</b></p>');addGo('Next!',()=>next(tries===1))}
+    else{beep(200,140);p.classList.add('shake')}
+  };
+}
+function end(){
+  const n=score.filter(Boolean).length;n>=4?sfx.win():sfx.wrong();
+  show(`<div class="hero huge">${glitch(n>=4?'happy':'smug',1)}</div><h2>You caught ${n} of 5. ${n>=4?'I’m so proud and so insulted.':'I’ll be honest: I cheated.'}</h2><p>That was the warm-up. A secret word is hiding in the Full Run.</p>`,n>=4?'#8fe3ea':'#ffd53d');
+  corner('Back',()=>modes());addGo('Try the Full Run',()=>begin('full'));addAlt('Quick Mix again','',start);scrollTo(0,0);
+}
+function addAlt(label,sub,f){addGo(label,f);const b=stage.lastElementChild;b.classList.add('alt');if(sub){const m=document.createElement('small');m.textContent=sub;b.append(m)}}
+// ---------- saved on this phone only: best scores, which questions were seen, right/wrong by topic
+const KEEP='ay-toaster-v1';let mem={best:0,time:0,seen:{},tally:{},since:0};
+try{const m=JSON.parse(localStorage.getItem(KEEP));if(m&&typeof m==='object')mem={best:+m.best||0,time:+m.time||0,seen:Object(m.seen),tally:Object(m.tally),since:+m.since||0}}catch{}
+const keep=()=>{try{localStorage.setItem(KEEP,JSON.stringify(mem))}catch{}};
+const TOPICS={scam:'Dodging scams',private:'Keeping things private',facts:'Checking facts',ai:'Using AI well',fair:'Playing fair'};
+const PTS=[0,100,200,300,400],RATE=['','Easy','Medium','Hard','Expert'],PASS=2200;
+const draw=(d,n)=>mix(BANK.filter(q=>q.d===d)).sort((a,b)=>(mem.seen[a.id]||0)-(mem.seen[b.id]||0)).slice(0,n);
+
+let run=null;
+const stopRun=()=>{if(run){clearInterval(run.tick);run=null}document.querySelector('#dots').hidden=false};
+function begin(mode,only){
+  stopRun();deck=[];score=[];
+  const e=draw(1,8),m=draw(2,7),h=draw(3,5);
+  const qs=only||(mode==='expert'?draw(4,10):mode==='full'?[...mix([...e.slice(0,6),...m.slice(0,2)]),...mix([...e.slice(6),...m.slice(2)]),...h]:mix([...e.slice(0,4),...m.slice(0,4),...h.slice(0,2)]));
+  run={mode,qs,n:0,pts:0,streak:0,log:[],penalty:0,t0:performance.now(),teased:0};
+  $('#dots').hidden=true;
+  if(mode==='speed')run.tick=setInterval(()=>{const c=$('#clock');if(c&&run)c.textContent=clock(run.stopped??elapsed())},100);
+  ask();
+}
+const elapsed=()=>(performance.now()-run.t0)/1000+run.penalty;
+const clock=s=>`${Math.floor(s/60)}:${(s%60).toFixed(1).padStart(4,'0')}`;
+function ask(){
+  const r=run,x=r.qs[r.n],speed=r.mode==='speed';let ready=0,done=false;
+  const paint=line=>{
+    show(`<div class="bar"><span>${r.n+1} of ${r.qs.length}</span><span>${speed?`<b id="clock">${clock(elapsed())}</b>`:`<b>${r.pts.toLocaleString()} pts</b>`}</span></div><div class="track"><i style="width:${r.n/r.qs.length*100}%"></i></div>
+    <p class="rate"><span class="sign">${RATE[x.d]} · ${PTS[x.d]}</span> ${r.streak>2?`<b>${r.streak} in a row!</b>`:''}</p><h2>${x.q}</h2>${line||''}<div class="opts ${speed?'fast':''}">${mix(x.o).map(o=>`<button class="opt">${o[0]}</button>`).join('')}</div>`,BG[r.n%5]);
+    ready=performance.now()+(speed?250:650);
+    stage.querySelectorAll('.opt').forEach(b=>b.onclick=()=>tap(b));
+  };
+  const tap=b=>{
+    const now=performance.now();if(done||now<ready||run!==r)return;
+    if(!speed&&r.teased<3&&now-ready<450){r.teased++;sfx.boing();paint(says('wow',pick(['Whoa, turbo thumbs! I shuffled the answers.','Did you read that, or just poke it?','Nice reflexes. Now try your eyes.']),1));return}
+    done=true;const ok=b.textContent===x.o[0][0];
+    if(!mem.seen[x.id]&&x.d<4){const t=mem.tally[x.t]||[0,0];mem.tally[x.t]=[t[0]+ok,t[1]+1];mem.since=mem.since||Date.now()}
+    mem.seen[x.id]=(mem.seen[x.id]||0)+1;keep();
+    r.log.push({x,ok});if(ok){r.pts+=PTS[x.d];r.streak++;sfx.right(r.streak)}else{r.streak=0;if(speed)r.penalty+=5;sfx.wrong()}
+    stage.querySelectorAll('.opt').forEach(c=>{c.disabled=true;if(c.textContent===x.o[0][0])c.classList.add('good');else if(c===b)c.classList.add('bad')});
+    const last=r.n+1>=r.qs.length,go=()=>{if(run!==r)return;r.n++;last?results():((r.mode==='full'||r.mode==='expert')&&r.n%5===0)?rest():ask()};
+    if(last&&speed)r.stopped=elapsed();
+    if(speed){stage.insertAdjacentHTML('beforeend',`<p class="big" style="font-size:24px">${ok?pick(['Yep!','Zoom!','Toasty!']):'+5 seconds. Ouch.'}</p>`);setTimeout(go,ok?420:1100);return}
+    const old=stage.querySelector('.hero');if(old)old.remove();
+    stage.querySelector('.opts').insertAdjacentHTML('beforebegin',says(ok?'happy':'oops',ok?pick(['Correct. I hate it.','Yes! Lucky guess? Don’t tell me.','Ugh, you’re good at this.','Right! I was about to say that.','Correct. My toast is sweating.']):x.o.find(o=>o[0]===b.textContent)[1],1));
+    stage.insertAdjacentHTML('beforeend',`<p><b>${x.why}</b></p>${x.d<4?risk(RISK[x.id]):''}`);addGo(last?'See my score':'Next!',go);
+  };
+  paint();
+}
+function rest(){
+  const r=run;show(`<h2>${r.n} down. ${r.pts.toLocaleString()} points. Glitch break!</h2><div class="hero huge">${glitch('smug',1)}</div><p class="big" style="font-size:23px">Whatever you do, don’t poke me.</p>`,BG[r.n%5]);
+  addGo('Keep going',()=>{if(run===r)ask()});
+}
+function results(){
+  const r=run,got=r.log.filter(l=>l.ok),miss=r.log.filter(l=>!l.ok),max=r.qs.reduce((a,q)=>a+PTS[q.d],0),secs=r.stopped,full=r.mode==='full',speed=r.mode==='speed',expert=r.mode==='expert',g=got.length;
+  let record=false;if(full&&r.pts>mem.best){mem.best=r.pts;record=true}
+  if(speed&&got.length>=7&&(!mem.time||secs<mem.time)){mem.time=secs;record=true}keep();
+  const pass=full&&r.pts>=PASS;pass?sfx.win():got.length>=r.qs.length/2?sfx.right(4):sfx.wrong();
+  show(`<div class="hero huge small1">${glitch(pass||!miss.length?'happy':'smug',1)}</div><div class="panel score"><p>${full?'Full Run':expert?'Expert Round':speed?'Speed Run':'Rematch'}${record?' · New best!':''}</p><h1>${speed?clock(secs):r.pts.toLocaleString()}</h1><p><b>${speed?`${got.length} of ${r.qs.length} right, ${r.pts.toLocaleString()} points`:`points out of ${max.toLocaleString()}. ${got.length} of ${r.qs.length} right.`}</b></p></div>
+  ${pass?`<div class="word"><p>You unlocked</p><h1 lang="haw">Nānā</h1><p class="mean">To look at, to observe</p><p>You looked before you leaped. That’s step one.</p></div>`:full?`<p class="big" style="font-size:22px">${PASS.toLocaleString()} points unlocks a secret word. ${r.pts>1700?'So close I can smell it.':'I have all day. I’m a toaster.'}</p>`:expert?`<h2>${g===10?'10 of 10. Are YOU a toaster?':g>=7?'The IT department would like a word. The word is “wow.”':g>=4?'You definitely fix everyone’s printer.':'Have you tried turning it off and on again?'}</h2>`:speed&&got.length<7?'<p><b>Get 7 or more right for your time to count.</b></p>':''}
+  ${miss.length?`<div class="panel"><h3>Glitch got you on these</h3><ul class="log">${miss.map(l=>`<li><b>${l.x.q}</b><br>Answer: ${l.x.o[0][0]}<br>${l.x.why}${l.x.d<4&&RISK[l.x.id]?`<br><b>What could happen?</b> ${RISK[l.x.id]}`:''}</li>`).join('')}</ul></div>`:'<h2>Perfect. I need to go lie down.</h2>'}
+  ${miss.some(l=>l.x.d<4&&RISK[l.x.id])?HELP:''}
+  ${got.length?`<details class="panel"><summary>You got these right (${got.length})</summary><ul class="log">${got.map(l=>`<li><b>${l.x.q}</b><br>${l.x.o[0][0]}</li>`).join('')}</ul></details>`:''}${expert?'':'<p class="small">Grown-ups can see right and wrong by topic on this phone.</p>'}`,pass?'#8fe3ea':'#ffd53d');
+  corner('Back',()=>modes());stopRun();$('#dots').hidden=true;
+  if(miss.length)addGo(miss.length===1?'Rematch: just that one':`Rematch: just those ${miss.length}`,()=>begin('rematch',miss.map(l=>l.x)));
+  addAlt(speed?'Run it again':expert?'Another expert round':'New Full Run','',()=>begin(speed?'speed':expert?'expert':'full'));addAlt('Pick a game','',modes);scrollTo(0,0);
+}
+let asked=false;
+const play=()=>{
+  if(asked)return modes();
+  deck=[];score=[];show(`<h2>Sound on?</h2><div class="hero huge">${glitch('wow',1)}</div>`,BG[1]);
+  corner('Back',()=>intro());addGo('Yes, make it loud',()=>{asked=true;setSound(true);modes()});addAlt('Shhh, I’m in class','',()=>{asked=true;setSound(false);modes()});scrollTo(0,0);
+};
+function modes(){
+  stopRun();deck=[];score=[];
+  show(`<h2>Pick your challenge</h2>${says('smug','None of these end well for you.')}`,BG[3]);
+  corner('Back',()=>intro());addGo('Full Run',()=>begin('full'));stage.lastElementChild.insertAdjacentHTML('beforeend',`<small>20 questions, big points${mem.best?` · Best ${mem.best.toLocaleString()}`:''}</small>`);
+  addAlt('Speed Run',`10 questions, beat the clock${mem.time?` · Best ${clock(mem.time)}`:''}`,()=>begin('speed'));
+  addAlt('Glitch Stories','Your choices, your mess. About a minute.',tale);addAlt('Quick Mix','5 silly mini games',start);addAlt('Expert Round','10 brutal questions. Go get a grown-up.',()=>begin('expert'));scrollTo(0,0);
+}
+
+// ---------- poke the toaster
+const slice=(f,c,x='')=>`<svg viewBox="0 0 200 210" aria-hidden="true"><path d="M42 196V86q-28-46 22-62h72q50 16 22 62v110q0 8-8 8H50q-8 0-8-8z" fill="${c}" stroke="#2a1633" stroke-width="6"/><path d="M58 186V84q-22-32 14-44h56q36 12 14 44v102z" fill="${f}"/>${x}</svg>`;
+const EYES='<circle cx="80" cy="98" r="7" fill="#2a1633"/><circle cx="120" cy="98" r="7" fill="#2a1633"/>',SMILE='<path d="M82 128q18 16 36 0" fill="none" stroke="#2a1633" stroke-width="6" stroke-linecap="round"/>';
+const POPS=[
+ ['Milk toast','“I’m sensitive.”',slice('#fff6dd','#d9a45a',EYES+'<path d="M70 124q15-16 30 0q15-16 30 0q-8 16-30 8q-22 8-30-8z" fill="#fff" stroke="#2a1633" stroke-width="4"/><path d="M82 150q18-10 36 0" fill="none" stroke="#2a1633" stroke-width="5" stroke-linecap="round"/>')],
+ ['Shark toast','“Hi.”',slice('#ffdf9e','#c98a3d',EYES+SMILE+'<path d="M80 30q16-40 46-30q-16 14-10 34z" fill="#7d93a8" stroke="#2a1633" stroke-width="5"/><ellipse cx="34" cy="146" rx="22" ry="17" fill="#ff5436" stroke="#2a1633" stroke-width="5"/><ellipse cx="166" cy="146" rx="22" ry="17" fill="#ff5436" stroke="#2a1633" stroke-width="5"/>')],
+ ['Space toast','“I am your breakfast.”',slice('#c9b8ff','#5b4a94','<rect x="62" y="84" width="76" height="26" rx="12" fill="#2a1633"/><path d="M84 132h32M84 144h32" stroke="#2a1633" stroke-width="5"/><path d="M40 190q-34 10-36-8q16-16 34-4M160 190q34 10 36-8q-16-16-34-4" fill="#fff" stroke="#2a1633" stroke-width="4"/>')],
+ ['Burnt toast','“I’ll be crumbs.”',slice('#5b4038','#2f201c','<path d="M58 86h84l-6 24q-16 8-30-6h-12q-14 14-30 6z" fill="#111"/><path d="M86 136h28" stroke="#ffd53d" stroke-width="6" stroke-linecap="round"/>')],
+ ['A sock','“So THAT’S where that went.”','<svg viewBox="0 0 200 210" aria-hidden="true"><path d="M62 14h66v92q0 14 20 26q40 22 24 50q-12 20-50 8l-44-18q-20-8-18-32z" fill="#ff8fb8" stroke="#2a1633" stroke-width="6" stroke-linejoin="round"/><path d="M62 40h66M62 64h66" stroke="#2a1633" stroke-width="10"/><path d="M148 190q-10-24 20-34" fill="none" stroke="#2a1633" stroke-width="5"/></svg>'],
+ ['Musubi','“Finally, some respect.”','<svg viewBox="0 0 200 210" aria-hidden="true"><rect x="24" y="88" width="152" height="88" rx="24" fill="#fffdf6" stroke="#2a1633" stroke-width="6"/><rect x="18" y="58" width="164" height="42" rx="16" fill="#e9816f" stroke="#2a1633" stroke-width="6"/><path d="M76 56h48v122H76z" fill="#23402f" stroke="#2a1633" stroke-width="6"/><circle cx="48" cy="130" r="6" fill="#2a1633"/><circle cx="152" cy="130" r="6" fill="#2a1633"/></svg>']];
+const GOLD=['GOLDEN TOAST','“Only the brave. Tell no one. Tell everyone.”',slice('#ffe066','#f0a500',EYES+SMILE+'<path d="M64 26l10-26 26 18 26-18 10 26z" fill="#ffd53d" stroke="#2a1633" stroke-width="5"/>')];
+let pokes=0,lastPop=-1,popping=false;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function poke(){
+  if(popping)return;if(run&&run.mode==='speed')return sfx.boing();
+  pokes++;const back=document.activeElement,gold=Math.random()<1/25,grump=pokes%7===0,p=gold?GOLD:POPS[lastPop=other(POPS,lastPop)];popping=true;
+  const o=document.createElement('div');o.className='boo';o.setAttribute('role','dialog');o.setAttribute('aria-label','Toaster surprise');document.body.append(o);
+  const close=()=>{o.remove();popping=false;if(back&&back.isConnected)back.focus({preventScroll:true})};
+  const reveal=()=>{if(!o.isConnected)return;gold?sfx.gold():sfx.sproing();o.className='boo lit'+(gold?' gold':'');o.innerHTML=`<div class="item">${p[2]}</div><h2>${grump?'Do I poke YOU?':p[0]}</h2><p class="big">${grump?'“Seven times. Seven.”':p[1]}</p><button class="go">OK, weird</button>`;const b=o.querySelector('button');b.onclick=close;o.onkeydown=e=>{if(e.key==='Escape')close();if(e.key==='Tab')e.preventDefault()};b.focus()};
+  if(calm)return reveal();
+  let k=0;const step=()=>{if(k===5)return setTimeout(reveal,420);o.innerHTML=`<span class="dun" style="font-size:${42+k*17}px">DUN DUN</span>`;sfx.dun(k);k++;setTimeout(step,[620,520,400,300,220][k-1])};step();
+}
+document.addEventListener('click',e=>{if(e.target.closest('.poke'))poke()});
+
+// ---------- Glitch Stories: a chat you tap through. Each scene: lines, then two choices [label, next scene, bad?]
+const TALE={
+ start:{l:[['me','You’re on a 6-game win streak in Block Bash.'],['x','yo ur good. want a FREE gold skin??']],c:[['Uh, who is this?','who'],['YES GIMME','code',1]]},
+ who:{l:[['x','im a mod lol. everyone gets one today. only 5 min left!!']],c:[['Check the game’s real site','win1'],['5 minutes?! OK, hurry!','code',1]]},
+ code:{l:[['x','ok just send me the 6 numbers u get by text'],['sys','TEXT: Your Block Bash login code is 481 205. Never share this code.']],c:[['Wait. “Never share”?','win2'],['Send the numbers','lost',1]]},
+ lost:{l:[['x','thx :)'],['sys','You have been logged out.'],['kai','hey why r u asking me for a $50 gift card??']],c:[['Warn Kai and tell an adult','saved'],['Say nothing and hope','worse',1]]},
+ worse:{l:[['sys','One hour later'],['kai','dude. Mia actually sent “you” $50. shes really upset']],c:[['OK. Tell everyone. Get help','late'],['Change my name and move to Mars','mars',1]]},
+ mars:{l:[['g','Mars has no Wi-Fi. Also no toast. Go tell someone.']],c:[['Fine. Get help','late']]},
+ win1:{end:'You kept your account!',mood:'happy',t:'The real site never mentioned free skins. “Mod” vanished in two seconds.',why:'“Only 5 minutes left” is there to stop you from checking. You checked anyway.'},
+ win2:{end:'Saved at the last second!',mood:'happy',t:'You read the text. The whole text. Glitch is shocked.',why:'That code was the key to your account. Anyone who asks for it wants to get in.'},
+ saved:{end:'You stopped it fast',mood:'wow',t:'Kai didn’t pay. The game froze your account, and you got it back two days later.',why:'The code let them log in as you, and then they went after your friends. Speaking up early kept it small.'},
+ late:{end:'You fixed it, slowly',mood:'oops',t:'You got the account back. Mia’s $50 is probably gone, and you owe her a real talk.',why:'The code let them be “you.” Every quiet hour gave them more time with your friends. Telling someone is what stopped it.'}};
+function tale(){
+  arcade=false;stopRun();deck=[];score=[];let token=tale.token=(tale.token||0)+1,slips=0,thread=[];
+  const who={x:'DragonKing99',kai:'Kai',g:'Glitch'};
+  const scene=id=>{
+    const n=TALE[id];
+    if(n.end){const first=slips===0;first||id==='win2'?sfx.win():sfx.right(2);
+      show(`<div class="hero huge small1">${glitch(n.mood,1)}</div><h2>${n.end}</h2><p>${n.t}</p><div class="risk"><b>What really happened?</b> ${n.why}</div>${id==='saved'||id==='late'?HELP:''}`,id==='late'?'#ffb3cf':'#b6ec8b');
+      corner('Back',()=>leave());addGo(slips?'Rewind and try again':'See what happens if I mess up',tale);addAlt('Pick a game','',modes);scrollTo(0,0);return}
+    show(`<h2>The Free Skin</h2><div class="chat">${thread.join('')}</div><div class="opts" id="pick"></div>`,'#c9b8ff');
+    const box=stage.querySelector('.chat'),mine=token;let k=0;
+    const line=()=>{
+      if(mine!==tale.token||!box.isConnected)return;
+      if(k<n.l.length){const [w,t]=n.l[k++],h=`<div class="msg ${w}">${who[w]?`<small>${who[w]}</small>`:''}${t}</div>`;thread.push(h);box.insertAdjacentHTML('beforeend',h);sfx.tap();scrollTo({top:document.body.scrollHeight,behavior:calm?'auto':'smooth'});return setTimeout(line,calm?0:n.l.length===k?500:1000)}
+      const pick=$('#pick');mix(n.c).forEach(([t,to,bad])=>{const b=document.createElement('button');b.className='opt';b.textContent=t;b.onclick=()=>{if(bad){slips++;sfx.wrong()}else sfx.right(1);thread.push(`<div class="msg you">${t}</div>`);scene(to)};pick.append(b)});
+      pick.scrollIntoView({block:'end',behavior:calm?'auto':'smooth'});
+    };setTimeout(line,250);
+  };scene('start');
+}
+
+function intro(){
+  arcade=false;stopRun();deck=[];score=[];at=0;
+  show(`<h1>Don’t trust the toaster</h1><div class="hero huge">${glitch('smug',1)}</div><p class="big" style="font-size:23px;line-height:1.2">Glitch is an AI. Glitch is also a toaster. Glitch is wrong a lot.</p>`,BG[0]);
+  corner();addGo('Play now',play);addAlt('Grown-ups, this way','(the door with the sensible shoes)',grown);scrollTo(0,0);
+}
+function grown(){
+  arcade=true;stopRun();const T=Object.entries(TOPICS).map(([k,l])=>[l,...(mem.tally[k]||[0,0])]),all=T.reduce((a,t)=>a+t[2],0);deck=[];score=[];at=0;
+  show(`<h2>Welcome, person who knows where the chargers are.</h2>${says('happy','I’m told you’re in charge. I’m also told you still say “the Google.”',1)}<div class="qa">
+  <div><h3>What is this?</h3><p>A game about spotting bad AI advice. Your kid thinks it’s about a toaster. Please don’t blow our cover.</p></div>
+  <div><h3>What we stand for</h3><p>Akamai Youth helps young people in Hawaiʻi use AI well: make good choices, speak up clearly, and build things that help others. The jokes are bait. The thinking is the point.</p><p><a class="out" href="https://www.akamaiyouth.org/#about" target="_blank" rel="noopener">About Akamai Youth</a><a class="out" href="https://www.akamaiyouth.org/#workshop" target="_blank" rel="noopener">Our first workshop</a></p></div>
+  <div class="panel"><h3>How it’s going on this phone</h3>${all<10?`<p><b>Still counting.</b> ${all?`${all} first tries so far.`:'Nobody has played a run yet.'} We show results after 10, because three lucky taps aren’t a statistic.</p>`:`<p>First tries answered right, by topic:</p><div class="bars">${T.filter(t=>t[2]).map(([l,r,n])=>`<div><span>${l}</span><span>${r} of ${n}</span><i style="width:${Math.max(4,r/n*100)}%"></i></div>`).join('')}</div>`}<p class="small"><b>Where this comes from:</b> real answers from this phone only${mem.since?`, since ${new Date(mem.since).toLocaleDateString([],{month:'long',day:'numeric',year:'numeric'})}`:''}. We count the first time each question is answered, not repeats. Expert questions aren’t included. Anyone who plays here is counted together.</p>${all?'<button id="wipe" class="chipbtn">Clear this phone’s results</button>':''}</div>
+  <div class="panel"><h3>What most kids pick</h3><p>Coming later: how players everywhere answer. Each graph will say how many people it counts and since when.</p></div>
+  <div><h3>What are they really learning?</h3><ul><li>Ask before using someone’s work</li><li>Keep private things private</li><li>Check before believing</li><li>Ask AI clear questions</li></ul></div>
+  <div><h3>What do you save about my kid?</h3><p>Scores and right-or-wrong counts stay on this phone. We don’t get them. No names, no accounts, no ads. The toaster can’t even remember breakfast. <a href="privacy.html" style="color:inherit">Read the privacy page</a></p></div>
+  <div><h3>Do I have to help?</h3><p>Nope. But try this at dinner: “What did the toaster get wrong today?” Then sit back.</p></div>
+  <div class="panel"><h3>This is a beta. Help us fix it</h3><p>Something confusing, wrong or not funny? Grown-ups, please tell us. Leave out kids’ names and personal details.</p><a class="out" href="mailto:info@akamaiyouth.org?subject=Toaster%20game%20feedback">Email info@akamaiyouth.org</a></div>
+  <div class="panel"><h3>Keep the toaster plugged in</h3><p>Workshops and equipment take help. Glitch will not be handling the money.</p><p class="small">Online donations aren’t open yet.</p><p><a class="out" href="https://www.akamaiyouth.org/#support" target="_blank" rel="noopener">Other ways to help</a></p></div></div>`,'#ffb3cf');
+  corner('Back',()=>intro());addGo('Take the grown-up test',()=>{score=[];at=0;deck=GROWN.map(g=>()=>{sfx.warp();story(g);corner('Quit',()=>grown())});deck[0]()});addAlt('Expert Round','For the parent who “works with computers”',()=>begin('expert'));addAlt('Back to the fun side','',intro);const w=$('#wipe');if(w)w.onclick=()=>{if(w.dataset.sure){mem={best:0,time:0,seen:{},tally:{},since:0};keep();grown()}else{w.dataset.sure=1;w.textContent='Really clear? Tap again'}};scrollTo(0,0);
+}
+function grownEnd(){
+  const n=score.filter(Boolean).length;n===3?beep(520,660,780,1040):beep(300,260);
+  show(`<div class="hero huge">${glitch(n===3?'happy':'smug',1)}</div><h2>${n===3?'3 of 3! Fine, you may keep the good scissors.':`${n} of 3. The mayonnaise people thank you.`}</h2><p><b>Same lesson for everyone: slow down, then check somewhere real.</b></p><p>Now hand the phone to a kid and see who catches more.</p>`,'#8fe3ea');
+  corner('Back',()=>grown());addGo('Kid’s turn',()=>{arcade=false;play()});addAlt('Start screen','',intro);scrollTo(0,0);
+}
+
+// The corner button: Quit inside a game, Back on the pages between games, hidden on the start screen.
+let exit=null;
+const corner=(label,f)=>{const q=$('#quit');q.hidden=!label;q.textContent=label||'';exit=f||null};
+function leave(){stopRun();tale.token=(tale.token||0)+1;deck=[];score=[];arcade=false;modes()}
+$('#quit').onclick=()=>{
+  if(popping||!exit)return;
+  if(!(run&&run.n>0&&run.mode!=='speed'))return exit();
+  popping=true;const r=run,o=document.createElement('div');o.className='boo ask';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','Quit this run?');
+  o.innerHTML=`<div style="width:150px">${glitch('wow')}</div><h2>Quit now?</h2><p class="big">You have ${r.pts.toLocaleString()} points. They won’t be saved.</p><button class="go">Keep playing</button><button class="go alt">Quit</button>`;
+  o.querySelector('.poke').disabled=true;document.body.append(o);
+  const [stay,bye]=o.querySelectorAll('.go'),close=()=>{o.remove();popping=false;$('#quit').focus({preventScroll:true})};
+  stay.onclick=close;bye.onclick=()=>{close();leave()};
+  o.onkeydown=e=>{if(e.key==='Escape')close();if(e.key==='Tab'){e.preventDefault();(document.activeElement===stay?bye:stay).focus()}};stay.focus();
+};
+intro();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}</script></body></html>
