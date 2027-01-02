@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Hawaiʻi Students Test AI as a Volcano Helper",
+    "text": [
+      "Before lava shoots up at Kīlauea, it often spills out of the vents, the openings where lava comes out. Students at UH Hilo and UH Mānoa are testing whether AI can spot these spills on public webcams.",
+      "A volcano scientist would then check what the AI finds. The tool is still a student project, and official forecasts and warnings come from the Hawaiian Volcano Observatory."
+    ],
+    "question": "What jobs should AI help with, and when should a person always double-check?",
+    "sourceName": "UH Hilo Stories",
+    "sourceUrl": "https://hilo.hawaii.edu/chancellor/stories/2026/12/23/student-research-ai-to-monitor-volcanoes/"
+  },
+  {
     "date": "2027-01-01",
     "title": "Hawaiʻi’s 2026 Word of the Year: “Generative”",
     "text": [
